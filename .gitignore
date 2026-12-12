@@ -3,6 +3,6 @@ _site/
 .jekyll-cache/
 .jekyll-metadata
 .sass-cache/
-vendor/
+/vendor/
 preview.html
 preview-team.html

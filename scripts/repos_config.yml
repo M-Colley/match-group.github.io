@@ -1,0 +1,53 @@
+# Configuration for scripts/update_repos.py, which regenerates _data/repos.json
+# (the repository carousel on the home page). Edit, then run the script.
+user: M-Colley
+min_merged_prs: 1         # upstream repositories need at least this many merged PRs by `user`
+include_archived: false   # also list archived repositories owned by `user`
+
+# owner/repo entries that are never shown (websites, profile repositories)
+exclude:
+  - M-Colley/match-group.github.io
+  - M-Colley/m-colley.github.io
+  - M-Colley/M-Colley
+  - every-body-counts/every-body-counts.github.io
+  - Zefwih/website
+
+# co-developed repositories owned by others, and forks we maintain, shown as "Built by us"
+built:
+  - Pascal-Jansen/Interactive-Bayesian-Optimization
+  - Pascal-Jansen/HUD-SUMO
+  - wgnrto/uniteye
+  - M-Colley/dagitty
+
+# repositories shown as contributions even without merged pull requests
+contributing:
+  - computationalinteraction/locci
+
+# description overrides (owner/repo: text); other repositories use their GitHub description
+descriptions:
+  Pascal-Jansen/Interactive-Bayesian-Optimization: "iBO: single- and multi-objective human-in-the-loop Bayesian optimisation for Unity, Unreal Engine, and Python"
+  Pascal-Jansen/HUD-SUMO: "Eclipse SUMO extension for in-vehicle head-up displays"
+  wgnrto/uniteye: "Cross-platform webcam eye tracking for Unity (MuC 2024)"
+  M-Colley/dagitty: "Accessible fork of DAGitty for beginner-focused causal diagramming"
+  M-Colley/mechcheck: "Automated checks and fixes for LaTeX papers and theses"
+  M-Colley/botorch-rust: "BoTorch's Gaussian processes and acquisition optimisation in Rust, with BoTorch's Python API"
+  M-Colley/openbo-rust: "Standalone transfer and continual Bayesian optimisation in Rust"
+  M-Colley/dbo-torch: "Dynamic Bayesian optimisation on BoTorch for objectives that drift with user learning and fatigue"
+  M-Colley/colleyRstats: "Reproducible statistical analysis, visualisation, and APA-style reporting in R (CRAN)"
+  M-Colley/lpm-sampling: "Spatially balanced Local Pivotal Method sampling and balance diagnostics"
+  M-Colley/myosuite-shadow: "Live muscle activation and fatigue estimates alongside pose-tracked human studies"
+  M-Colley/myosuite-carla: "Muscle-actuated driver operating physical pedals and a steering wheel in CARLA"
+  M-Colley/embodied-ui: "Contact-operated buttons, knobs, pedals, and touchscreens in MuJoCo, bridged to Unity and CARLA"
+  M-Colley/embodied-human: "Coupled sensorimotor, cognitive, and trust modules evaluated against human benchmarks"
+  M-Colley/myosuite-soma: "Pose-conditioned 3D muscle and skin anatomy for MyoSuite"
+  M-Colley/pedsumo: "Eclipse SUMO extension for automated vehicle and pedestrian interaction (HRI 2024)"
+  M-Colley/uam-sumo: "Eclipse SUMO extension for urban air mobility (HRI 2025)"
+  M-Colley/sumo-micromobility: "Eclipse SUMO extension for sidewalk micromobility"
+  M-Colley/citysample-carla: "Epic's City Sample (Unreal Engine 5.8) as a CARLA map with RGB, depth, LiDAR, and segmentation"
+  M-Colley/mobility-energy-cosim: "Co-simulation of SUMO and CityLearn for automated EV energy dispatch"
+  M-Colley/v2x-interop: "Vehicle-to-grid interfaces for ISO 15118-20, OCPP 2.1, and OpenADR 3.0"
+  M-Colley/reprobe: "Docker-sandboxed reproducibility checks mapped to ACM and FAIR badges"
+  M-Colley/overleaf-template-updater: "Updates stale LaTeX templates via three-way merge"
+  M-Colley/team-formation: "Optimal student project teams with OR-Tools CP-SAT"
+  M-Colley/VIP-Sim2: "Gaze-contingent simulation of 21 vision impairment symptoms (UIST 2025)"
+  M-Colley/Bayesian-Optimization-for-Game-Engines: "Human-in-the-loop Bayesian optimisation packages for Unity and Unreal Engine"

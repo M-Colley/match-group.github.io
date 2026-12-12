@@ -26,6 +26,7 @@ Almost everything is data-driven — edit these files in [`_data/`](_data):
 | News | `_data/news.yml` |
 | Awards / fellowships | `_data/awards.yml`, `_data/grants.yml` |
 | Talks | `_data/invited_talks.yml`, `_data/conference_talks.yml` |
+| Repository carousel (home page) | `scripts/repos_config.yml`, then `scripts/update_repos.py` writes `_data/repos.json` |
 | Page text (home, research, about, team, …) | `_pages/*.md` |
 | Site title, tagline, navigation | `_config.yml` |
 | Visual design | `css/main.scss` |

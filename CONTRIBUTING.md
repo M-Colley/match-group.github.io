@@ -106,6 +106,20 @@ File: [`_data/news.yml`](_data/news.yml). Newest first, at the top:
 - Awards: [`_data/awards.yml`](_data/awards.yml) → `- name: "Award name, venue year"`
 - Grants/fellowships: [`_data/grants.yml`](_data/grants.yml) → `- name: "Grant/fellowship (year)"`
 
+## Repository carousel (home page)
+
+The carousel lists our public GitHub repositories and every upstream repository with a merged pull
+request by Mark. [`scripts/update_repos.py`](scripts/update_repos.py) regenerates `_data/repos.json`
+from the GitHub API; do not edit `_data/repos.json` by hand. To include, exclude, or re-describe a
+repository, edit [`scripts/repos_config.yml`](scripts/repos_config.yml), then run:
+
+```bash
+pip install pyyaml
+GITHUB_TOKEN=$(gh auth token) python scripts/update_repos.py
+```
+
+and commit `_data/repos.json`.
+
 ---
 
 ## Adding a photo or teaser image

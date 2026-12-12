@@ -92,6 +92,20 @@ image: /images/hero-road.jpg
   <a href="{{ site.url }}{{ site.baseurl }}/publications" class="btn-ghost">All publications →</a>
 </div>
 
+<!-- ===================== OPEN SOURCE ===================== -->
+{% if site.data.repos and site.data.repos.size > 0 %}
+<div class="row" markdown="0">
+  <div class="col-sm-12">
+    <div class="section-kicker">Open source</div>
+    <h2 class="section-heading">What we build and contribute to</h2>
+  </div>
+</div>
+{% include repo-carousel.html %}
+<div style="margin: 2px 0 26px;" markdown="0">
+  <a href="{{ site.url }}{{ site.baseurl }}/software/" class="btn-ghost">Our software →</a>
+</div>
+{% endif %}
+
 <!-- ===================== RECENT NEWS ===================== -->
 <div class="row" markdown="0">
   <div class="col-sm-12">

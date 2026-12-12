@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Interactive-Bayesian-Optimization",
+    "owner": "Pascal-Jansen",
+    "url": "https://github.com/Pascal-Jansen/Interactive-Bayesian-Optimization",
+    "description": "iBO: single- and multi-objective human-in-the-loop Bayesian optimisation for Unity, Unreal Engine, and Python",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "myosuite",
+    "owner": "MyoHub",
+    "url": "https://github.com/MyoHub/myosuite",
+    "description": "Musculoskeletal models and tasks simulated in MuJoCo",
+    "language": "Python",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "mechcheck",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/mechcheck",
+    "description": "Automated checks and fixes for LaTeX papers and theses",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "sumo",
+    "owner": "eclipse-sumo",
+    "url": "https://github.com/eclipse-sumo/sumo",
+    "description": "Microscopic, multimodal traffic simulation",
+    "language": "C++",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "botorch-rust",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/botorch-rust",
+    "description": "BoTorch's Gaussian processes and acquisition optimisation in Rust, with BoTorch's Python API",
+    "language": "Rust",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "myo_sim",
+    "owner": "MyoHub",
+    "url": "https://github.com/MyoHub/myo_sim",
+    "description": "Musculoskeletal model collection used by MyoSuite",
+    "language": "",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "colleyRstats",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/colleyRstats",
+    "description": "Reproducible statistical analysis, visualisation, and APA-style reporting in R (CRAN)",
+    "language": "R",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "CityLearn",
+    "owner": "intelligent-environments-lab",
+    "url": "https://github.com/intelligent-environments-lab/CityLearn",
+    "description": "Reinforcement learning environment for building and district energy management",
+    "language": "Python",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "myosuite-shadow",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/myosuite-shadow",
+    "description": "Live muscle activation and fatigue estimates alongside pose-tracked human studies",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "newton",
+    "owner": "newton-physics",
+    "url": "https://github.com/newton-physics/newton",
+    "description": "GPU-accelerated physics simulation engine built on NVIDIA Warp",
+    "language": "Python",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "pedsumo",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/pedsumo",
+    "description": "Eclipse SUMO extension for automated vehicle and pedestrian interaction (HRI 2024)",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "carla",
+    "owner": "carla-simulator",
+    "url": "https://github.com/carla-simulator/carla",
+    "description": "Open-source simulator for autonomous driving research",
+    "language": "C++",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "VIP-Sim2",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/VIP-Sim2",
+    "description": "Gaze-contingent simulation of 21 vision impairment symptoms (UIST 2025)",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "mujoco",
+    "owner": "google-deepmind",
+    "url": "https://github.com/google-deepmind/mujoco",
+    "description": "General-purpose physics engine for robotics, biomechanics, and machine learning",
+    "language": "C++",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "uam-sumo",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/uam-sumo",
+    "description": "Eclipse SUMO extension for urban air mobility (HRI 2025)",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "locci",
+    "owner": "computationalinteraction",
+    "url": "https://github.com/computationalinteraction/locci",
+    "description": "Living and Open Curriculum on Computational Interaction",
+    "language": "",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "citysample-carla",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/citysample-carla",
+    "description": "Epic's City Sample (Unreal Engine 5.8) as a CARLA map with RGB, depth, LiDAR, and segmentation",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "embodied-ui",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/embodied-ui",
+    "description": "Contact-operated buttons, knobs, pedals, and touchscreens in MuJoCo, bridged to Unity and CARLA",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "reprobe",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/reprobe",
+    "description": "Docker-sandboxed reproducibility checks mapped to ACM and FAIR badges",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "dbo-torch",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/dbo-torch",
+    "description": "Dynamic Bayesian optimisation on BoTorch for objectives that drift with user learning and fatigue",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "HUD-SUMO",
+    "owner": "Pascal-Jansen",
+    "url": "https://github.com/Pascal-Jansen/HUD-SUMO",
+    "description": "Eclipse SUMO extension for in-vehicle head-up displays",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "myosuite-carla",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/myosuite-carla",
+    "description": "Muscle-actuated driver operating physical pedals and a steering wheel in CARLA",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "embodied-human",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/embodied-human",
+    "description": "Coupled sensorimotor, cognitive, and trust modules evaluated against human benchmarks",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "myosuite-soma",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/myosuite-soma",
+    "description": "Pose-conditioned 3D muscle and skin anatomy for MyoSuite",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "openbo-rust",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/openbo-rust",
+    "description": "Standalone transfer and continual Bayesian optimisation in Rust",
+    "language": "Rust",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "lpm-sampling",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/lpm-sampling",
+    "description": "Spatially balanced Local Pivotal Method sampling and balance diagnostics",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "sumo-micromobility",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/sumo-micromobility",
+    "description": "Eclipse SUMO extension for sidewalk micromobility",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "mobility-energy-cosim",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/mobility-energy-cosim",
+    "description": "Co-simulation of SUMO and CityLearn for automated EV energy dispatch",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "v2x-interop",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/v2x-interop",
+    "description": "Vehicle-to-grid interfaces for ISO 15118-20, OCPP 2.1, and OpenADR 3.0",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "Bayesian-Optimization-for-Game-Engines",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/Bayesian-Optimization-for-Game-Engines",
+    "description": "Human-in-the-loop Bayesian optimisation packages for Unity and Unreal Engine",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "uniteye",
+    "owner": "wgnrto",
+    "url": "https://github.com/wgnrto/uniteye",
+    "description": "Cross-platform webcam eye tracking for Unity (MuC 2024)",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "dagitty",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/dagitty",
+    "description": "Accessible fork of DAGitty for beginner-focused causal diagramming",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "overleaf-template-updater",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/overleaf-template-updater",
+    "description": "Updates stale LaTeX templates via three-way merge",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "team-formation",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/team-formation",
+    "description": "Optimal student project teams with OR-Tools CP-SAT",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "oss-sweep",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/oss-sweep",
+    "description": "",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "agent-standards",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/agent-standards",
+    "description": "",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "user-interface-metrics",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/user-interface-metrics",
+    "description": "",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "uim-models",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/uim-models",
+    "description": "",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "open-road-extraction",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/open-road-extraction",
+    "description": "",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "humanai-twin",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/humanai-twin",
+    "description": "",
+    "language": "",
+    "role": "built",
+    "merged_prs": 0
+  }
+]
