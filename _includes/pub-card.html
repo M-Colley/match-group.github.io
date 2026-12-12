@@ -1,0 +1,13 @@
+{% comment %}
+  One publication card. Usage: {% include pub-card.html pub=pub %}
+  Without `image`, the thumbnail shows the venue and year instead of a teaser.
+{% endcomment %}{% assign card = include.pub %}
+<div class="pub-card">
+  <div class="pub-thumb{% if card.preview %} has-video{% endif %}{% unless card.image %} no-image{% endunless %}">{% if card.image %}<img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ card.image }}" alt="{{ card.title | escape }} teaser" loading="lazy">{% else %}<span class="pub-thumb-label" aria-hidden="true">{{ card.venue }}<br>{{ card.year }}</span>{% endif %}{% if card.preview %}<video class="pub-video-preview" muted loop playsinline preload="none"><source src="{{ site.url }}{{ site.baseurl }}/files/videos/previews/{{ card.preview }}" type="video/mp4"></video>{% endif %}</div>
+  <div class="pub-body">
+    <div class="pub-title">{{ card.title }}{% if card.award %}<span class="award-badge">★ {{ card.award }}</span>{% endif %}</div>
+    <div class="pub-authors">{{ card.authors }}{% if card.note %} <span class="pub-note">({{ card.note }})</span>{% endif %}</div>
+    <div class="pub-venue">{{ card.venue }} · {{ card.year }}</div>
+    <div class="pub-links">{% for link in card.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a>{% endfor %}</div>
+  </div>
+</div>

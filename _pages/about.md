@@ -34,29 +34,37 @@ Meet the people behind the lab on the [team page]({{ site.url }}{{ site.baseurl 
   {% if member.github %} <a href="{{ member.github }}" target="_blank"><i class="fa fa-github-square fa-2x"></i></a> {% endif %}
   {% if member.researchgate %} <a href="{{ member.researchgate }}" target="_blank"><i class="ai ai-researchgate-square ai-2x"></i></a> {% endif %}
 
-  <p style="margin-top: 14px;">Mark is a tenure-track Lecturer (Assistant Professor) in HCI at UCLIC and a
-  Fellow of the Higher Education Academy (FHEA). Before joining UCL he was a Research Associate in the
-  Institute of Media Informatics at Ulm University with Enrico Rukzio, and in 2023 he visited the Future
-  Automation Research Laboratory at Cornell Tech with Wendy Ju. He defended his PhD — <em>"Calibrating
-  Trust in Automated Vehicles"</em> — in 2024, and has held visiting professorships at the University of
-  Tokyo (Canon Foundation Fellowship), TU Eindhoven, and TH Ingolstadt. His multidisciplinary work in
-  HCI, accessibility, and computational modelling has been recognised with a SIGCHI Special Recognition,
-  the UCL Computer Science Early Career Researcher of the Year 2025, and multiple paper awards.</p>
+  <p style="margin-top: 14px;">Mark is an Associate Professor in HCI at UCLIC and a Fellow of the Higher
+  Education Academy (FHEA). Before joining UCL in 2024, he was a Research Associate at the Institute of
+  Media Informatics at Ulm University with Enrico Rukzio. In 2023, he visited the Future Automation
+  Research Laboratory at Cornell Tech with Wendy Ju. He completed his PhD, <em>"Calibrating Trust in
+  Automated Vehicles"</em>, at Ulm University in 2024. Since then, he has held visiting professorships at
+  the University of Tokyo (Canon Foundation Research Fellowship), TU Eindhoven, and TH Ingolstadt. He is
+  Senior Editor of Behaviour &amp; Information Technology (from January 2027) and Associate Editor of
+  IMWUT, IJHCS, and IEEE Transactions on Human-Machine Systems. His work received an ACM SIGCHI Special
+  Recognition, the UCL Computer Science Early Career Researcher of the Year 2025 award, the UCL Open
+  Science and Scholarship Award 2026, and multiple paper awards.</p>
 </div>
 {% endfor %}
 
 ## Research agenda
 
-Mobility is a cornerstone of societal participation and growth. As we move towards automated systems
-and explore new transport modes such as urban air mobility, we face both challenges — like *undertrust*
-in technology — and opportunities — like *enhanced accessibility*. Our research pursues three goals:
+We develop computational methods that adapt interactive systems to individual users. The core method is
+human-in-the-loop multi-objective Bayesian optimisation, which searches the design space of an interface
+using sparse and noisy ratings from participants. We complement this method with multi-scale models of
+user behaviour:
 
-1. **Characterising novel mobility systems** — empirical studies that surface the challenges and
-   opportunities of emerging mobility, with a particular focus on accessibility.
-2. **Behavioural analytics** — understanding the travel behaviour and needs of the general public and
-   vulnerable groups across diverse traffic scenarios.
-3. **Human-centric solutions** — turning those insights into prototypes, guidelines, simulation tools,
-   and collaborations that make traffic safer and more accessible for all.
+1. **Biomechanical and sensorimotor simulation** in MuJoCo and MyoSuite, including models of physical
+   fatigue.
+2. **Vision-language model personas** as simulated participants for pilot testing and study design.
+3. **City-scale traffic simulation** in SUMO and CARLA to estimate population-level effects of interface
+   designs.
+
+Laboratory, VR, and field studies then evaluate the resulting designs on trust, attention, workload,
+physical fatigue, and observed behaviour. Our primary application domains are automated vehicles and
+accessibility for blind, low-vision, deaf, and hard-of-hearing people. In both domains, design errors are
+safety-critical and user capabilities vary widely. We publish software, data, and study materials openly
+in line with the FAIR principles.
 
 {% if site.data.awards and site.data.awards.first.name != "x" %}
 ## Selected awards &amp; honours

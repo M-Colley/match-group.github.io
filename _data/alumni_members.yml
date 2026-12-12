@@ -1,1 +1,8 @@
-[]
+# Alumni, including completed PhDs Mark co-mentored. `url` (optional) links the person's name.
+# Template:
+# - name: Full Name
+#   info: "PhD completed YEAR, University"
+#   url: https://...
+- name: Dr. Annika Stampf
+  info: "PhD completed 2025, Ulm University (co-mentored 2021 to 2025)"
+  url: https://www.uni-ulm.de/in/mi/institut/personal/annika-stampf/

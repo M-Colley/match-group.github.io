@@ -44,8 +44,8 @@ code {padding: 6px 8px; font-size: 90%;}
   <div class="pillar-card">
     <span class="pillar-icon" aria-hidden="true">🧠</span>
     <h4>Computational Modelling &amp; Simulation</h4>
-    <p>Bayesian optimisation, traffic simulation, and human-centred models that predict and enhance
-       user experience.</p>
+    <p>Human-in-the-loop Bayesian optimisation, simulated users, and traffic simulation for evaluating
+       interfaces at scale.</p>
   </div>
 </div>
 
@@ -78,20 +78,26 @@ code {padding: 6px 8px; font-size: 90%;}
   <img src="{{ site.url }}{{ site.baseurl }}/images/respic/computational.png" alt="OptiCarVis: Bayesian-optimised automated-vehicle visualisations" class="img-responsive" width="45%" style="float: left; border-radius:7px" />
   <h4 style="overflow: hidden; padding: 0px 16px"> Computational Modelling &amp; Simulation </h4>
   <p style="padding: 0px 16px"> Traditional user-centred design is slow and expensive. We make it more
-  efficient with computational methods: <strong>multi-objective Bayesian optimisation</strong> to
-  automatically design and tune vehicle and eHMI visualisations
-  (<a href="https://dl.acm.org/doi/full/10.1145/3706598.3713514" target="_blank" rel="noopener">OptiCarVis</a>),
-  and large-scale traffic simulation to study how interaction designs play out across whole streets
-  and cities (<a href="https://github.com/M-Colley/pedsumo" target="_blank" rel="noopener">PedSUMO</a>).
-  These models let us predict user experience and behaviour, and explore design spaces that would be
-  impractical to test by hand. </p>
+  efficient with computational methods. <strong>Human-in-the-loop multi-objective Bayesian
+  optimisation</strong> designs and tunes vehicle and eHMI visualisations from sparse and noisy participant
+  ratings (<a href="https://dl.acm.org/doi/full/10.1145/3706598.3713514" target="_blank" rel="noopener">OptiCarVis</a>).
+  Simulated users complement these studies. Musculoskeletal models in
+  <a href="https://github.com/MyoHub/myosuite" target="_blank" rel="noopener">MyoSuite</a> estimate
+  physical effort and fatigue, and vision-language model personas support the
+  <a href="https://doi.org/10.1145/3772318.3790537" target="_blank" rel="noopener">pilot testing of field studies</a>.
+  Traffic simulation in SUMO and CARLA
+  (<a href="https://github.com/M-Colley/pedsumo" target="_blank" rel="noopener">PedSUMO</a>,
+  <a href="https://github.com/M-Colley/uam-sumo" target="_blank" rel="noopener">UAM-SUMO</a>) estimates how
+  interaction designs play out across whole streets and cities. Together, these models predict user
+  experience and behaviour and make large design spaces tractable. </p>
 </div>
 
 <div class="join-box" markdown="0">
   <h3>Open science</h3>
-  <p>Much of our software and many of our datasets are released openly — see the
-  <a href="https://github.com/M-Colley" target="_blank" rel="noopener">group's GitHub</a> for simulation
-  tools such as PedSUMO and Bayesian-optimisation toolkits, and the
-  <a href="{{ site.url }}{{ site.baseurl }}/publications">publications page</a> for papers, videos, and
-  supplementary material.</p>
+  <p>We release software, datasets, and study materials openly. The
+  <a href="{{ site.url }}{{ site.baseurl }}/software/">software page</a> lists our tools for Bayesian
+  optimisation, user simulation, traffic simulation, and research quality checks. Papers, videos, and
+  supplementary material are on the
+  <a href="{{ site.url }}{{ site.baseurl }}/publications">publications page</a>, and all code is on
+  <a href="https://github.com/M-Colley" target="_blank" rel="noopener">GitHub</a>.</p>
 </div>

@@ -48,7 +48,7 @@ File: [`_data/publist.yml`](_data/publist.yml). Add a block:
 
 ```yaml
 - title: "Full Paper Title"
-  image: teaser.jpg              # a teaser image in images/pubpic/ (see "Adding a photo")
+  image: teaser.jpg              # optional teaser in images/pubpic/ (see "Adding a photo"); without it the card shows venue and year
   preview: clip.preview.mp4      # optional short hover video, in files/videos/previews/
   authors: "Author One, <strong>Group Member</strong>, Author Three"
   note: "* Joint first authors"  # optional footnote
@@ -84,7 +84,14 @@ File: [`_data/news.yml`](_data/news.yml). Newest first, at the top:
   - name: Full Name
     affiliation: University Name
     since: 2026
+    note: thesis submitted  # optional, shown after the start year
     url: https://...        # optional — links the person's name (homepage / profile / Scholar)
+  ```
+- Alumni (incl. completed PhDs): [`_data/alumni_members.yml`](_data/alumni_members.yml)
+  ```yaml
+  - name: Dr. Full Name
+    info: "PhD completed 2026, University Name"
+    url: https://...        # optional — links the person's name
   ```
 - Visiting researchers: [`_data/visiting.yml`](_data/visiting.yml)
   ```yaml

@@ -63,35 +63,37 @@ researchers who want to work at the intersection of HCI, accessibility, and mobi
 </div>
 {% endif %}
 
-{% if site.data.alumni_members.size > 0 %}
-## Alumni
-
-{% for member in site.data.alumni_members %}
-* **{{ member.name }}** — {{ member.info }}
-{% endfor %}
-{% endif %}
-
 ## Affiliated PhD researchers
 
-PhD students and candidates Mark co-mentors at partner institutions.
+PhD students, PhD candidates, and early-career researchers Mark co-mentors at partner institutions.
 
 <div markdown="0">
 {% assign aff_groups = site.data.affiliates | group_by: "affiliation" %}
 {% for g in aff_groups %}
 <h4 class="aff-group">{{ g.name }}</h4>
 <ul class="aff-list">
-{% for p in g.items %}<li>{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %} <span class="aff-since">· since {{ p.since }}</span></li>{% endfor %}
+{% for p in g.items %}<li>{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %} <span class="aff-since">· since {{ p.since }}{% if p.note %} · {{ p.note }}{% endif %}</span></li>{% endfor %}
 </ul>
 {% endfor %}
 </div>
 
-## Recent &amp; upcoming visiting researchers
+## Visiting researchers
 
 <div markdown="0">
 <ul class="aff-list">
 {% for p in site.data.visiting %}<li>{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %} <span class="aff-since">· {{ p.period }}</span></li>{% endfor %}
 </ul>
 </div>
+
+{% if site.data.alumni_members.size > 0 %}
+## Alumni
+
+<div markdown="0">
+<ul class="aff-list">
+{% for p in site.data.alumni_members %}<li>{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.info %} <span class="aff-since">· {{ p.info }}</span>{% endif %}</li>{% endfor %}
+</ul>
+</div>
+{% endif %}
 
 ## Friends of the lab
 

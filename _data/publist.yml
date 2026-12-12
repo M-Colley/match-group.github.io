@@ -3,7 +3,7 @@
 # To add a paper, copy this template and fill it in (delete optional lines you don't need):
 #
 # - title: "Full Paper Title"
-#   image: teaser.jpg              # teaser in images/pubpic/
+#   image: teaser.jpg              # optional teaser in images/pubpic/ (else venue + year are shown)
 #   preview: clip.preview.mp4      # optional hover video in files/videos/previews/
 #   authors: "Author One, <strong>Group Member</strong>, Author Three"
 #   note: "* Joint first authors"  # optional
@@ -26,6 +26,8 @@
   year: 2026
   selected: true
   links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3791195"
     - name: "arXiv"
       url: "https://arxiv.org/abs/2601.19385"
     - name: "Video"
@@ -39,12 +41,14 @@
   year: 2026
   selected: true
   links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3791877"
     - name: "arXiv"
       url: "https://arxiv.org/abs/2601.19421"
     - name: "Video"
       url: "https://m-colley.github.io/files/videos/provoice.mp4"
 
-- title: "eHMI for All — Investigating the Effect of External Communication of Automated Vehicles on Pedestrians, Manual Drivers, and Cyclists in Virtual Reality"
+- title: "eHMI for All — Investigating the Effect of External Communication of Automated Vehicles on Pedestrians, Manual Drivers, and Cyclists"
   image: ehmi4all.jpg
   preview: ehmi4all.preview.mp4
   authors: "<strong>Mark Colley</strong>, Simon Kopp, Debargha Dey, Pascal Jansen, Enrico Rukzio"
@@ -52,10 +56,86 @@
   year: 2026
   selected: true
   links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3790585"
     - name: "arXiv"
       url: "https://arxiv.org/abs/2601.19440"
     - name: "Video"
       url: "https://m-colley.github.io/files/videos/ehmi4all.mp4"
+
+# New 2026 entries below have no teaser yet. Add a file to images/pubpic/ and set `image:` to show it.
+- title: "Peeking Ahead of the Field Study: Exploring VLM Personas as Support Tools for Embodied Studies in HCI"
+  authors: "Xinyue Gui, Ding Xia, <strong>Mark Colley</strong>, Yuan Li, Vishal Chauhan, Anubhav Anubhav, Zhongyi Zhou, Ehsan Javanmardi, Stela Hanbyeol Seo, Chia-Ming Chang, Manabu Tsukada, Takeo Igarashi"
+  note: "Mark Colley: corresponding author"
+  venue: "ACM CHI"
+  year: 2026
+  award: "Honorable Mention"
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3790537"
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2602.16157"
+
+- title: "Don't Worry, Just Follow Me: Prototyping and In-the-Wild Evaluation of Smart Pole Interaction Unit with Mobility"
+  authors: "Vishal Chauhan, Anubhav Anubhav, <strong>Mark Colley</strong>, Chia-Ming Chang, Xinyue Gui, Ding Xia, Ehsan Javanmardi, Takeo Igarashi, Kantaro Fujiwara, Manabu Tsukada"
+  note: "Mark Colley: corresponding author"
+  venue: "ACM CHI"
+  year: 2026
+  award: "Honorable Mention"
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3790882"
+
+- title: "Towards Inclusive External Human-Machine Interface: Exploring the Effects of Visual and Auditory eHMI for Deaf and Hard-of-Hearing People"
+  authors: "Wenge Xu, Foroogh Hajiseyedjavadi, Kurtis Weir, Chukwuemeka Eze, <strong>Mark Colley</strong>"
+  venue: "ACM CHI"
+  year: 2026
+  award: "Honorable Mention"
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3790738"
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2601.13889"
+
+- title: "Exploring the Impacts of Background Noise on Auditory Stimuli of Audio-Visual eHMIs for Hearing, Deaf, and Hard-of-Hearing People"
+  authors: "Wenge Xu, Foroogh Hajiseyedjavadi, Debargha Dey, Tram Thi Minh Tran, <strong>Mark Colley</strong>"
+  venue: "ACM CHI"
+  year: 2026
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3791557"
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2601.13098"
+
+- title: "Understanding How Mobile Interactions Shape Grasp and Contact Patterns Beyond the Touchscreen"
+  authors: "Carolin Stellmacher, Leon Tristan Dratzidis, André Zenner, Iddo Yehoshua Wald, Johannes Schöning, Yvonne Rogers, Donald Degraen, <strong>Mark Colley</strong>"
+  venue: "ACM CHI"
+  year: 2026
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3772318.3790565"
+
+- title: "Effects of Auditory Information for People With Visual Impairments in Highly Automated Vehicles"
+  authors: "<strong>Mark Colley</strong>, Tobias Volkmar Aescht, Omid Rajabi, Max Rädler, Pascal Jansen, Enrico Rukzio"
+  venue: "ACM AutomotiveUI"
+  year: 2026
+  award: "Open Science Award"
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3828157.3828774"
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2607.28544"
+
+- title: "Multi-Session User Experience Assessments of Computationally Optimized Automated Vehicle Functionality Visualizations"
+  authors: "<strong>Mark Colley*</strong>, Pascal Jansen*, Svenja Krauß, Enrico Rukzio"
+  note: "* Joint first authors"
+  venue: "ACM AutomotiveUI"
+  year: 2026
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3828157.3828785"
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2607.28552"
 
 - title: "OptiCarVis: Improving Automated Vehicle Functionality Visualizations Using Bayesian Optimization to Enhance User Experience"
   image: opticarvis.jpg
