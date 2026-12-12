@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate _data/repos.json for the repository carousel on the home page.
 
-"Built by us": public, non-fork repositories owned by `user`, plus the `built` list in
-scripts/repos_config.yml (co-developed repositories owned by others).
+"Built by us": the highlighted repositories in the `built` list of scripts/repos_config.yml, in that order.
 "Contributing": repositories owned by others in which `user` has at least `min_merged_prs`
 merged pull requests (GitHub search API), plus the `contributing` list in the config.
 
@@ -72,14 +71,6 @@ def main() -> None:
     descriptions = {k.lower(): v for k, v in (cfg.get("descriptions") or {}).items()}
     min_merged = int(cfg.get("min_merged_prs", 1))
 
-    # Public repositories owned by `user`. Forks are skipped: their upstreams count via merged PRs.
-    owned, page = [], 1
-    while batch := get(f"/users/{user}/repos", {"type": "owner", "per_page": 100, "page": page}):
-        owned += batch
-        page += 1
-    owned = [r for r in owned if not r["fork"] and not r["private"]
-             and (cfg.get("include_archived") or not r["archived"])]
-
     # Merged pull requests by `user` in repositories owned by others.
     merged: Counter = Counter()
     query = f"author:{user} type:pr is:merged -user:{user}"
@@ -94,30 +85,24 @@ def main() -> None:
     if res.get("total_count", 0) > 1000:
         print(f"warning: {res['total_count']} merged PRs; counts cover the first 1000", file=sys.stderr)
 
-    repos: dict[str, dict] = {}
-    for r in owned:
-        if r["full_name"].lower() not in exclude:
-            repos[r["full_name"].lower()] = entry(r, "built", merged.get(r["full_name"].lower(), 0), descriptions)
+    # Highlighted repositories we build (config order), then upstream repositories (most merged PRs first).
+    built_names = [name.lower() for name in cfg.get("built") or []]
+    contrib_names = [name.lower() for name in cfg.get("contributing") or []]
+    contrib_names += [name for name, count in merged.most_common() if count >= min_merged]
+    built, contrib, seen = [], [], set()
+    for names, role, target in ((built_names, "built", built), (contrib_names, "contributing", contrib)):
+        for name in names:
+            if name in seen or name in exclude:
+                continue
+            seen.add(name)
+            repo = get(f"/repos/{name}")
+            if not repo or repo.get("private"):
+                print(f"skipped {name}: not found or private", file=sys.stderr)
+                continue
+            target.append(entry(repo, role, merged.get(name, 0), descriptions))
+    contrib.sort(key=lambda e: (-e["merged_prs"], -e["stars"], e["name"].lower()))
 
-    wanted = {name.lower(): "built" for name in cfg.get("built") or []}
-    for name in cfg.get("contributing") or []:
-        wanted.setdefault(name.lower(), "contributing")
-    for name, count in merged.items():
-        if count >= min_merged:
-            wanted.setdefault(name, "contributing")
-    for name, role in wanted.items():
-        if name in repos or name in exclude:
-            continue
-        repo = get(f"/repos/{name}")
-        if not repo or repo.get("private"):
-            print(f"skipped {name}: not found or private", file=sys.stderr)
-            continue
-        repos[name] = entry(repo, role, merged.get(name, 0), descriptions)
-
-    # Alternate built (most starred first) and contributed (most merged PRs first) repositories.
-    built = sorted((e for e in repos.values() if e["role"] == "built"), key=lambda e: (-e["stars"], e["name"].lower()))
-    contrib = sorted((e for e in repos.values() if e["role"] != "built"),
-                     key=lambda e: (-e["merged_prs"], -e["stars"], e["name"].lower()))
+    # Alternate built and contributed repositories so both kinds appear early in the carousel.
     items = [e for pair in zip_longest(built, contrib) for e in pair if e]
     for e in items:
         e.pop("stars")

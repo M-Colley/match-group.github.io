@@ -2,10 +2,9 @@
 # (the repository carousel on the home page). Edit and commit: the workflow
 # .github/workflows/update-repos.yml then regenerates the data. It also runs every Monday.
 user: M-Colley
-min_merged_prs: 1         # upstream repositories need at least this many merged PRs by `user`
-include_archived: false   # also list archived repositories owned by `user`
+min_merged_prs: 51        # upstream repositories need more than 50 merged PRs by `user`
 
-# owner/repo entries that are never shown (websites, profile repositories)
+# owner/repo entries that are never shown
 exclude:
   - M-Colley/match-group.github.io
   - M-Colley/m-colley.github.io
@@ -13,16 +12,37 @@ exclude:
   - every-body-counts/every-body-counts.github.io
   - Zefwih/website
 
-# co-developed repositories owned by others, and forks we maintain, shown as "Built by us"
+# highlighted repositories we build or co-develop, shown as "Built by us" in this order
 built:
   - Pascal-Jansen/Interactive-Bayesian-Optimization
+  - M-Colley/mechcheck
+  - M-Colley/botorch-rust
+  - M-Colley/colleyRstats
+  - M-Colley/myosuite-shadow
+  - M-Colley/pedsumo
+  - M-Colley/VIP-Sim2
+  - M-Colley/uam-sumo
+  - M-Colley/citysample-carla
+  - M-Colley/embodied-ui
+  - M-Colley/reprobe
+  - M-Colley/dbo-torch
   - Pascal-Jansen/HUD-SUMO
+  - M-Colley/myosuite-carla
+  - M-Colley/embodied-human
+  - M-Colley/myosuite-soma
+  - M-Colley/openbo-rust
+  - M-Colley/lpm-sampling
+  - M-Colley/sumo-micromobility
+  - M-Colley/mobility-energy-cosim
+  - M-Colley/v2x-interop
+  - M-Colley/Bayesian-Optimization-for-Game-Engines
   - wgnrto/uniteye
   - M-Colley/dagitty
+  - M-Colley/overleaf-template-updater
+  - M-Colley/team-formation
 
-# repositories shown as contributions even without merged pull requests
-contributing:
-  - computationalinteraction/locci
+# repositories shown as contributions regardless of merged pull requests
+contributing: []
 
 # description overrides (owner/repo: text); other repositories use their GitHub description
 descriptions:
