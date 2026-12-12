@@ -7,6 +7,7 @@ scripts/repos_config.yml (co-developed repositories owned by others).
 merged pull requests (GitHub search API), plus the `contributing` list in the config.
 
 Run:       GITHUB_TOKEN=$(gh auth token) python scripts/update_repos.py   (then commit _data/repos.json)
+In CI:     .github/workflows/update-repos.yml runs this every Monday and when this script or its config changes.
 Requires:  Python 3.9+ and PyYAML. The search API needs a token; any GitHub token with public read access works.
 """
 from __future__ import annotations

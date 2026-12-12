@@ -110,15 +110,16 @@ File: [`_data/news.yml`](_data/news.yml). Newest first, at the top:
 
 The carousel lists our public GitHub repositories and every upstream repository with a merged pull
 request by Mark. [`scripts/update_repos.py`](scripts/update_repos.py) regenerates `_data/repos.json`
-from the GitHub API; do not edit `_data/repos.json` by hand. To include, exclude, or re-describe a
-repository, edit [`scripts/repos_config.yml`](scripts/repos_config.yml), then run:
+from the GitHub API; do not edit `_data/repos.json` by hand. The *Update repository carousel* workflow
+runs the script every Monday and commits the result. To include, exclude, or re-describe a repository,
+edit [`scripts/repos_config.yml`](scripts/repos_config.yml) and commit: the workflow then runs
+immediately. You can also start it under **Actions → Update repository carousel → Run workflow**, or
+run it locally and commit `_data/repos.json`:
 
 ```bash
 pip install pyyaml
 GITHUB_TOKEN=$(gh auth token) python scripts/update_repos.py
 ```
-
-and commit `_data/repos.json`.
 
 ---
 

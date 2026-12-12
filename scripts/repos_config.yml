@@ -1,5 +1,6 @@
 # Configuration for scripts/update_repos.py, which regenerates _data/repos.json
-# (the repository carousel on the home page). Edit, then run the script.
+# (the repository carousel on the home page). Edit and commit: the workflow
+# .github/workflows/update-repos.yml then regenerates the data. It also runs every Monday.
 user: M-Colley
 min_merged_prs: 1         # upstream repositories need at least this many merged PRs by `user`
 include_archived: false   # also list archived repositories owned by `user`
