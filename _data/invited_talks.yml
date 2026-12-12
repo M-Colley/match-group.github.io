@@ -1,6 +1,22 @@
-# Invited talks & seminars, newest first. See CONTRIBUTING.md.
-# Template:  - name: 'Talk title — venue (year)'
-- name: '&ldquo;Approaches to studying cross-cultural dimensions of mobility&rdquo; — University of Tokyo, User Interface Research Group (2026)'
-- name: "Invited talk, World Usability Day Ingolstadt (2025)"
-- name: "Invited talk, Huawei User Experience Design Technology Conference (UXTC), Lund (2025)"
-- name: '&ldquo;Advanced Topics of HCI&rdquo; — guest lecture, JKU Linz (2025)'
+# Invited talks, seminars, courses & tutorials, newest first. See CONTRIBUTING.md.
+# Template:  - name: 'Talk title, venue (year)'
+- name: '&ldquo;ICI: An Introduction to Computational Interaction&rdquo;, full-day tutorial, ACM IUI 2027, Helsinki (2027)'
+- name: 'Invited seminar, Department of Industrial and Systems Engineering, The Hong Kong Polytechnic University (2027)'
+- name: 'Dagstuhl Seminar 26432, Computational Theories of Interactive Behavior (2026)'
+- name: '&ldquo;Optimizing Interactive Mobility Interfaces with Human Feedback: Multi-Objective Bayesian Optimization in Practice&rdquo;, invited course, S<sup>3</sup>CIX 2026, University of Glasgow (2026)'
+- name: '&ldquo;Bayesian Optimization as a Theory of Interaction&rdquo;, invited theory pitch, S<sup>3</sup>CIX 2026 workshop &ldquo;Theory in Computational Interaction&rdquo;, University of Glasgow (2026)'
+- name: '&ldquo;Shaping the Future of Personalized Mobility&rdquo;, Interactive Visual Intelligence Lab, University of Tokyo (2026)'
+- name: '&ldquo;Approaches to studying cross-cultural dimensions of mobility&rdquo;, User Interface Research Group, University of Tokyo (2026)'
+- name: '&ldquo;Evaluation and Impact of Argument-Based Recommendations&rdquo;, Shonan Meeting 239, Building Trustworthy and Interactive Recommender Systems through Argumentation (2026)'
+- name: '&ldquo;HCI for mobility and beyond in the era of AI&rdquo;, Huawei User Experience Design Technology Conference (UXTC), Lund (2025)'
+- name: '&ldquo;Shaping the Future of Mobility&rdquo;, World Usability Day Ingolstadt (2025)'
+- name: '&ldquo;Human-in-the-Loop Bayesian Optimization for ALL&rdquo;, tutorial with Pascal Jansen, Mensch und Computer (2025)'
+- name: '&ldquo;Advanced Topics of HCI&rdquo;, guest lecture, JKU Linz (2025)'
+- name: 'Miraikan, The National Museum of Emerging Science and Innovation, Tokyo (2025)'
+- name: '&ldquo;Shaping the Future of Mobility&rdquo;, User Interface Research Group, University of Tokyo (2025)'
+- name: '&ldquo;Shaping the Future of Mobility&rdquo;, guest speaker, Decision &amp; Design Spring Retreat (2025)'
+- name: 'Department of Engineering, University of Cambridge (2025)'
+- name: 'HCI Research Centre, Birmingham City University (2024)'
+- name: 'Design Lab, University of Sydney (2024)'
+- name: '&ldquo;Automotive UI: The Intersection of Accessibility, Computational Methods, &amp; Design&rdquo;, iLab, University of Calgary (2023)'
+- name: '&ldquo;Inclusive Interaction with Future Mobility&rdquo;, Human-Centered Systems Lab, KIT (2022)'

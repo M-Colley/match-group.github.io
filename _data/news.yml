@@ -1,9 +1,33 @@
 # Most recent first. `headline` may contain HTML.
+- date: "October 2026"
+  headline: 'Mark was promoted to Associate Professor in Human-Computer Interaction at UCL. From January 2027, he serves as Senior Editor of <a href="https://www.tandfonline.com/journals/tbit20" target="_blank" rel="noopener">Behaviour &amp; Information Technology</a>.'
+
+- date: "October 2026"
+  headline: 'The <a href="https://computationalinteraction.github.io/locci/" target="_blank" rel="noopener">Living and Open Curriculum on Computational Interaction (LOCCI)</a> went live with the module <em>Human-in-the-Loop Optimization</em>, co-authored by Mark and Thomas Langerak. A full-day LOCCI tutorial follows at ACM IUI 2027 in Helsinki. Mark also took part in Dagstuhl Seminar 26432 on <a href="https://www.dagstuhl.de/de/seminars/seminar-calendar/seminar-details/26432" target="_blank" rel="noopener">Computational Theories of Interactive Behavior</a>.'
+
+- date: "2026"
+  headline: 'Mark won the <a href="https://www.ucl.ac.uk/library/open-science-research-support/open-science/about-office-open-science-scholarship/ucl-open-science-and-scholarship-awards" target="_blank" rel="noopener">UCL Open Science and Scholarship Award 2026</a> in the category <em>Open-source software/analytical tools</em>. The AutoUI 2026 award committee gave its Open Science Award to <em>Effects of Auditory Information for People With Visual Impairments in Highly Automated Vehicles</em> for the FAIR release of all study materials.'
+
+- date: "2026"
+  headline: 'New accepted work: two UIST 2026 papers (MoTUI, Tap2Stop), an ACL 2026 paper (See2Refine), three AutoUI 2026 papers, and the CHI 2027 workshop <a href="https://every-body-counts.github.io/" target="_blank" rel="noopener">Every Body Counts: Towards Embodied User Simulation in HCI</a>.'
+
+- date: "June 2026"
+  headline: 'At the 10th Summer School and Symposium on Computational Interaction (S<sup>3</sup>CIX 2026) in Glasgow, Mark taught an invited course on multi-objective Bayesian optimisation with human feedback and gave the theory pitch <em>&ldquo;Bayesian Optimization as a Theory of Interaction&rdquo;</em>.'
+
+- date: "April 2026"
+  headline: 'Three co-authored CHI 2026 papers received Honorable Mention Awards (top 5%): VLM personas as support tools for embodied studies, a mobile Smart Pole Interaction Unit for pedestrians, and visual and auditory eHMIs for deaf and hard-of-hearing people.'
+
 - date: "April 2026"
   headline: 'Mark was selected as a <a href="https://www.absw.org.uk/pages/absw-media-fellowships" target="_blank" rel="noopener">2026 ABSW Media Fellow</a>. Supported by UCL, he will spend several weeks embedded in a major UK media outlet, working with science journalists to communicate HCI and future-mobility research to a broader audience.'
 
+- date: "March 2026"
+  headline: 'Our research on automated vehicles and deaf and hard-of-hearing road users features in <a href="https://theconversation.com/how-driverless-vehicles-can-be-made-safer-for-deaf-and-hard-of-hearing-people-277648" target="_blank" rel="noopener">The Conversation</a>.'
+
 - date: "February 2026"
   headline: "Mark is a Visiting Professor at the University of Tokyo, supported by the Canon Foundation Research Fellowship, in Takeo Igarashi's User Interface Research Group."
+
+- date: "January 2026"
+  headline: '<a href="https://aerospaceamerica.aiaa.org/year-in-review/2025-simulations-focus-on-emerging-aircraft-designs-and-crowded-airspace/" target="_blank" rel="noopener">Aerospace America (AIAA)</a> featured <a href="https://github.com/M-Colley/uam-sumo" target="_blank" rel="noopener">UAM-SUMO</a> and its Ingolstadt proof of concept in its review of 2025 simulation work.'
 
 - date: "January 2026"
   headline: 'Mark joined the ACM Transactions on Computer-Human Interaction (TOCHI) Distinguished Reviewer Board, and 10 co-authored papers were conditionally accepted to CHI&rsquo;26 — see you in Barcelona!'

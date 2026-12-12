@@ -1,14 +1,12 @@
-# PhD students & candidates Mark co-mentors at partner institutions (from CV, April 2026).
-# Rendered grouped by affiliation on the Team page. `url` (optional) links the person's name.
-- name: Pascal Jansen
+# PhD students, PhD candidates, and early-career researchers Mark co-mentors at partner institutions
+# (from CV, December 2026). Rendered grouped by affiliation on the Team page.
+# `url` (optional) links the person's name. `note` (optional) is shown after the start year.
+# Completed PhDs move to _data/alumni_members.yml.
+- name: Dr. Pascal Jansen
   affiliation: Ulm University
   since: 2021
   url: https://pascal-jansen.github.io/
-- name: Annika Stampf
-  affiliation: Ulm University
-  since: 2021
-  url: https://www.uni-ulm.de/in/mi/institut/personal/annika-stampf/
-- name: Luca-Maxim Meinhardt
+- name: Dr. Luca-Maxim Meinhardt
   affiliation: Ulm University
   since: 2022
   url: https://www.uni-ulm.de/in/mi/institut/personal/luca-maxim-meinhardt/
@@ -24,7 +22,7 @@
   affiliation: Ulm University
   since: 2025
   url: https://www.uni-ulm.de/in/mi/institut/personal/julian-britten/
-- name: Mathias Haimerl
+- name: Dr. Mathias Haimerl
   affiliation: TH Ingolstadt
   since: 2021
   url: https://hcig.thi.de/team/mathias-haimerl/
@@ -32,7 +30,7 @@
   affiliation: University of Tokyo
   since: 2025
   url: https://tomfluff.github.io/
-- name: Xinyue Gui
+- name: Dr. Xinyue Gui
   affiliation: University of Tokyo
   since: 2025
   url: https://xinyuegui.github.io/

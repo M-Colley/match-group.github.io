@@ -15,15 +15,16 @@
 
 - name: Mark Colley
   photo: Mark_Colley.jpg
-  info: Group Lead — Lecturer (Assistant Professor) in HCI, UCL
+  info: "Group Lead · Associate Professor in HCI, UCL"
   website: https://m-colley.github.io/
   email: m.colley@ucl.ac.uk
   scholar: https://scholar.google.com/citations?user=Kt5I7wYAAAAJ&hl=de
   github: https://github.com/M-Colley
-  number_educ: 3
-  education1: Human-Computer Interaction (HCI)
-  education2: Accessibility & Inclusive Design
-  education3: Mobility & Automated Vehicle Interaction
+  number_educ: 4
+  education1: Human-in-the-loop multi-objective Bayesian optimisation of interfaces
+  education2: Simulated users (biomechanical models, VLM personas, traffic simulation)
+  education3: Automated vehicle interaction and trust calibration
+  education4: Accessibility for blind, low-vision, deaf, and hard-of-hearing people
 
 - name: Ramneek Ahluwalia
   photo: Ramneek_Ahluwalia.jpg
@@ -34,6 +35,9 @@
   education2: Assistive technology for blind & low-vision users
   education3: Human-centred product design
 
+- name: Rian Stephens
+  info: "PhD Student, UCL · Mark Colley: primary supervisor (with Anthony Steed)"
+
 - name: Lan Xiao
   photo: Lan_Xiao.png
   info: "PhD Student, UCL · Mark Colley: second supervisor"
@@ -43,6 +47,10 @@
   education1: Human-Computer Interaction
   education2: Accessibility
   education3: Computer-Supported Cooperative Work (CSCW)
+
+- name: Catherine Kourou
+  info: "PhD Student, UCL · Mark Colley: second supervisor (with Philip Treleaven) · funded by Lloyds Bank"
+  website: https://uk.linkedin.com/in/catherinekourou
 
 - name: Coral Zawadzki
   photo: Coral_Zawadzki.jpg

@@ -28,7 +28,7 @@ image: /images/hero-road.jpg
 
 <!-- ===================== STATS ===================== -->
 <div class="stat-grid" markdown="0">
-  <div class="stat"><div class="stat-num">80+</div><div class="stat-label">First-author papers</div></div>
+  <div class="stat"><div class="stat-num">40+</div><div class="stat-label">First-author full papers</div></div>
   <div class="stat"><div class="stat-num">30+</div><div class="stat-label">CHI full papers</div></div>
   <div class="stat"><div class="stat-num">10+</div><div class="stat-label">IMWUT full papers</div></div>
   <div class="stat"><div class="stat-num">Multiple</div><div class="stat-label">Best-paper awards</div></div>
@@ -67,8 +67,8 @@ image: /images/hero-road.jpg
   <div class="pillar-card">
     <span class="pillar-icon" aria-hidden="true">🧠</span>
     <h4>Computational Modelling &amp; Simulation</h4>
-    <p>Bayesian optimisation of interfaces, large-scale traffic simulation (e.g. PedSUMO), and
-       human-centred models that predict and improve user experience.</p>
+    <p>Human-in-the-loop Bayesian optimisation of interfaces, simulated users (biomechanical models
+       in MyoSuite, VLM personas), and large-scale traffic simulation in SUMO and CARLA.</p>
   </div>
 </div>
 <div style="margin: 6px 0 26px;" markdown="0">
@@ -85,22 +85,26 @@ image: /images/hero-road.jpg
 <div class="pub-list" markdown="0">
 {% assign selected = site.data.publist | where: "selected", true %}
 {% for pub in selected limit:3 %}
-  <div class="pub-card">
-    <div class="pub-thumb{% if pub.preview %} has-video{% endif %}"><img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ pub.image }}" alt="{{ pub.title | escape }} teaser" loading="lazy">{% if pub.preview %}<video class="pub-video-preview" muted loop playsinline preload="none"><source src="{{ site.url }}{{ site.baseurl }}/files/videos/previews/{{ pub.preview }}" type="video/mp4"></video>{% endif %}</div>
-    <div class="pub-body">
-      <div class="pub-title">{{ pub.title }}{% if pub.award %}<span class="award-badge">★ {{ pub.award }}</span>{% endif %}</div>
-      <div class="pub-authors">{{ pub.authors }}</div>
-      <div class="pub-venue">{{ pub.venue }} · {{ pub.year }}</div>
-      <div class="pub-links">
-        {% for link in pub.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a>{% endfor %}
-      </div>
-    </div>
-  </div>
+  {% include pub-card.html pub=pub %}
 {% endfor %}
 </div>
 <div style="margin: 2px 0 26px;" markdown="0">
   <a href="{{ site.url }}{{ site.baseurl }}/publications" class="btn-ghost">All publications →</a>
 </div>
+
+<!-- ===================== OPEN SOURCE ===================== -->
+{% if site.data.repos and site.data.repos.size > 0 %}
+<div class="row" markdown="0">
+  <div class="col-sm-12">
+    <div class="section-kicker">Open source</div>
+    <h2 class="section-heading">What we build and contribute to</h2>
+  </div>
+</div>
+{% include repo-carousel.html %}
+<div style="margin: 2px 0 26px;" markdown="0">
+  <a href="{{ site.url }}{{ site.baseurl }}/software/" class="btn-ghost">Our software →</a>
+</div>
+{% endif %}
 
 <!-- ===================== RECENT NEWS ===================== -->
 <div class="row" markdown="0">

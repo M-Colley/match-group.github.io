@@ -1,0 +1,64 @@
+name: Update repository carousel
+
+# Regenerates _data/repos.json (public repositories we build or contribute to) with
+# scripts/update_repos.py and commits it when it changed.
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"   # Mondays, 04:23 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/update_repos.py
+      - scripts/repos_config.yml
+      - .github/workflows/update-repos.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-repos-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml==6.0.2
+
+      - name: Regenerate _data/repos.json
+        run: python scripts/update_repos.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if changed
+        id: commit
+        run: |
+          if git diff --quiet -- _data/repos.json; then
+            echo "No changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/repos.json
+          git commit -m "Update repository carousel data"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN may not start a Pages build on their own.
+      - name: Request a GitHub Pages build
+        if: steps.commit.outputs.changed == 'true' && github.ref_name == 'main'
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "Pages build request failed; the next push rebuilds the site."
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

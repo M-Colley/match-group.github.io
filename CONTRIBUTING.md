@@ -48,7 +48,7 @@ File: [`_data/publist.yml`](_data/publist.yml). Add a block:
 
 ```yaml
 - title: "Full Paper Title"
-  image: teaser.jpg              # a teaser image in images/pubpic/ (see "Adding a photo")
+  image: teaser.jpg              # optional teaser in images/pubpic/ (see "Adding a photo"); without it the card shows venue and year
   preview: clip.preview.mp4      # optional short hover video, in files/videos/previews/
   authors: "Author One, <strong>Group Member</strong>, Author Three"
   note: "* Joint first authors"  # optional footnote
@@ -84,7 +84,14 @@ File: [`_data/news.yml`](_data/news.yml). Newest first, at the top:
   - name: Full Name
     affiliation: University Name
     since: 2026
+    note: thesis submitted  # optional, shown after the start year
     url: https://...        # optional — links the person's name (homepage / profile / Scholar)
+  ```
+- Alumni (incl. completed PhDs): [`_data/alumni_members.yml`](_data/alumni_members.yml)
+  ```yaml
+  - name: Dr. Full Name
+    info: "PhD completed 2026, University Name"
+    url: https://...        # optional — links the person's name
   ```
 - Visiting researchers: [`_data/visiting.yml`](_data/visiting.yml)
   ```yaml
@@ -98,6 +105,21 @@ File: [`_data/news.yml`](_data/news.yml). Newest first, at the top:
 - Invited talks: [`_data/invited_talks.yml`](_data/invited_talks.yml) → `- name: 'Talk title — venue (year)'`
 - Awards: [`_data/awards.yml`](_data/awards.yml) → `- name: "Award name, venue year"`
 - Grants/fellowships: [`_data/grants.yml`](_data/grants.yml) → `- name: "Grant/fellowship (year)"`
+
+## Repository carousel (home page)
+
+The carousel lists our public GitHub repositories and every upstream repository with a merged pull
+request by Mark. [`scripts/update_repos.py`](scripts/update_repos.py) regenerates `_data/repos.json`
+from the GitHub API; do not edit `_data/repos.json` by hand. The *Update repository carousel* workflow
+runs the script every Monday and commits the result. To include, exclude, or re-describe a repository,
+edit [`scripts/repos_config.yml`](scripts/repos_config.yml) and commit: the workflow then runs
+immediately. You can also start it under **Actions → Update repository carousel → Run workflow**, or
+run it locally and commit `_data/repos.json`:
+
+```bash
+pip install pyyaml
+GITHUB_TOKEN=$(gh auth token) python scripts/update_repos.py
+```
 
 ---
 
