@@ -6,16 +6,16 @@
     "description": "iBO: single- and multi-objective human-in-the-loop Bayesian optimisation for Unity, Unreal Engine, and Python",
     "language": "Python",
     "role": "built",
-    "merged_prs": 3
+    "merged_prs": 9
   },
   {
-    "name": "sumo",
-    "owner": "eclipse-sumo",
-    "url": "https://github.com/eclipse-sumo/sumo",
-    "description": "Eclipse SUMO is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks. It allows for intermodal simulation including pedestrians and comes with a large set of tools for scenario creation.",
+    "name": "myosuite",
+    "owner": "MyoHub",
+    "url": "https://github.com/MyoHub/myosuite",
+    "description": "MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 115
+    "merged_prs": 236
   },
   {
     "name": "mechcheck",
@@ -27,13 +27,13 @@
     "merged_prs": 0
   },
   {
-    "name": "myosuite",
-    "owner": "MyoHub",
-    "url": "https://github.com/MyoHub/myosuite",
-    "description": "MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API.",
+    "name": "sumo",
+    "owner": "eclipse-sumo",
+    "url": "https://github.com/eclipse-sumo/sumo",
+    "description": "Eclipse SUMO is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks. It allows for intermodal simulation including pedestrians and comes with a large set of tools for scenario creation.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 111
+    "merged_prs": 131
   },
   {
     "name": "botorch-rust",
@@ -231,7 +231,7 @@
     "description": "Cross-platform webcam eye tracking for Unity (MuC 2024)",
     "language": "C#",
     "role": "built",
-    "merged_prs": 5
+    "merged_prs": 9
   },
   {
     "name": "dagitty",
