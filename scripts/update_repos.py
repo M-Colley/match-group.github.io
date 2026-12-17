@@ -19,6 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
+from datetime import date, timedelta
 from itertools import zip_longest
 from pathlib import Path
 
@@ -51,6 +52,43 @@ def get(path: str, params: dict | None = None):
             raise
 
 
+def search_page(query: str, page: int) -> dict:
+    time.sleep(2.2)  # search API limit: 30 requests per minute
+    return get("/search/issues", {"q": query, "per_page": 100, "page": page}) or {}
+
+
+def merged_pr_counts(user: str) -> Counter:
+    """Count merged PRs by `user` per repository owned by others (lower-case owner/repo).
+
+    The search API returns at most 1000 results per query, so a merge-date range with more
+    results is split in half until every part fits.
+    """
+    counts: Counter = Counter()
+    base = f"author:{user} type:pr is:merged -user:{user}"
+
+    def search(start: date, end: date) -> None:
+        query = f"{base} merged:{start.isoformat()}..{end.isoformat()}"
+        res = search_page(query, 1)
+        total = res.get("total_count", 0)
+        if total > 1000 and start < end:
+            mid = start + (end - start) // 2
+            search(start, mid)
+            search(mid + timedelta(days=1), end)
+            return
+        if total > 1000:
+            print(f"warning: {total} merged PRs on {start}; counts for that day cover 1000", file=sys.stderr)
+        items, page = res.get("items", []), 1
+        while True:
+            counts.update(i["repository_url"].split("/repos/", 1)[1].lower() for i in items)
+            if len(items) < 100 or page == 10:
+                return
+            page += 1
+            items = search_page(query, page).get("items", [])
+
+    search(date(2008, 1, 1), date.today() + timedelta(days=1))
+    return counts
+
+
 def entry(repo: dict, role: str, merged: int, descriptions: dict) -> dict:
     return {
         "name": repo["name"],
@@ -71,19 +109,7 @@ def main() -> None:
     descriptions = {k.lower(): v for k, v in (cfg.get("descriptions") or {}).items()}
     min_merged = int(cfg.get("min_merged_prs", 1))
 
-    # Merged pull requests by `user` in repositories owned by others.
-    merged: Counter = Counter()
-    query = f"author:{user} type:pr is:merged -user:{user}"
-    res: dict = {}
-    for page in range(1, 11):  # the search API returns at most 1000 results
-        res = get("/search/issues", {"q": query, "per_page": 100, "page": page}) or {}
-        items = res.get("items", [])
-        merged.update(i["repository_url"].split("/repos/", 1)[1].lower() for i in items)
-        if len(items) < 100:
-            break
-        time.sleep(2.5)  # search API limit: 30 requests per minute
-    if res.get("total_count", 0) > 1000:
-        print(f"warning: {res['total_count']} merged PRs; counts cover the first 1000", file=sys.stderr)
+    merged = merged_pr_counts(user)
 
     # Highlighted repositories we build (config order), then upstream repositories (most merged PRs first).
     built_names = [name.lower() for name in cfg.get("built") or []]
