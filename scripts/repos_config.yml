@@ -42,7 +42,13 @@ built:
   - M-Colley/team-formation
 
 # repositories shown as contributions regardless of merged pull requests
-contributing: []
+contributing:
+  - citylearn-project/CityLearn
+  - MyoHub/myo_sim
+  - computationalinteraction/locci
+  - newton-physics/newton
+  - carla-simulator/carla
+  - google-deepmind/mujoco
 
 # description overrides (owner/repo: text); other repositories use their GitHub description
 descriptions:
