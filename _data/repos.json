@@ -6,7 +6,7 @@
     "description": "iBO: single- and multi-objective human-in-the-loop Bayesian optimisation for Unity, Unreal Engine, and Python",
     "language": "Python",
     "role": "built",
-    "merged_prs": 9
+    "merged_prs": 17
   },
   {
     "name": "myosuite",
@@ -15,7 +15,7 @@
     "description": "MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 236
+    "merged_prs": 319
   },
   {
     "name": "mechcheck",
@@ -33,7 +33,7 @@
     "description": "Eclipse SUMO is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks. It allows for intermodal simulation including pedestrians and comes with a large set of tools for scenario creation.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 131
+    "merged_prs": 167
   },
   {
     "name": "botorch-rust",
@@ -51,7 +51,7 @@
     "description": ":crystal_ball: Easy access to model information for various model objects",
     "language": "R",
     "role": "contributing",
-    "merged_prs": 84
+    "merged_prs": 98
   },
   {
     "name": "colleyRstats",
@@ -63,6 +63,15 @@
     "merged_prs": 0
   },
   {
+    "name": "CityLearn",
+    "owner": "citylearn-project",
+    "url": "https://github.com/citylearn-project/CityLearn",
+    "description": "Open-source Gymnasium environment for energy coordination and demand response in buildings and energy communities, with PV, batteries, electric vehicles, thermostats, and flexible loads. Compare controllers, from simple rules to reinforcement learning, on the same scenarios and KPIs. An LF Energy Sandbox project.",
+    "language": "Python",
+    "role": "contributing",
+    "merged_prs": 66
+  },
+  {
     "name": "myosuite-shadow",
     "owner": "M-Colley",
     "url": "https://github.com/M-Colley/myosuite-shadow",
@@ -70,6 +79,15 @@
     "language": "Python",
     "role": "built",
     "merged_prs": 0
+  },
+  {
+    "name": "performance",
+    "owner": "easystats",
+    "url": "https://github.com/easystats/performance",
+    "description": ":muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...)",
+    "language": "R",
+    "role": "contributing",
+    "merged_prs": 65
   },
   {
     "name": "pedsumo",
@@ -81,6 +99,15 @@
     "merged_prs": 0
   },
   {
+    "name": "report",
+    "owner": "easystats",
+    "url": "https://github.com/easystats/report",
+    "description": ":scroll: :tada: Automated reporting of objects in R",
+    "language": "R",
+    "role": "contributing",
+    "merged_prs": 51
+  },
+  {
     "name": "VIP-Sim2",
     "owner": "M-Colley",
     "url": "https://github.com/M-Colley/VIP-Sim2",
@@ -88,6 +115,15 @@
     "language": "C#",
     "role": "built",
     "merged_prs": 0
+  },
+  {
+    "name": "myo_sim",
+    "owner": "MyoHub",
+    "url": "https://github.com/MyoHub/myo_sim",
+    "description": "Musculoskeletal Models in MuJoCo",
+    "language": "Python",
+    "role": "contributing",
+    "merged_prs": 38
   },
   {
     "name": "uam-sumo",
@@ -99,6 +135,15 @@
     "merged_prs": 0
   },
   {
+    "name": "newton",
+    "owner": "newton-physics",
+    "url": "https://github.com/newton-physics/newton",
+    "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+    "language": "Python",
+    "role": "contributing",
+    "merged_prs": 17
+  },
+  {
     "name": "citysample-carla",
     "owner": "M-Colley",
     "url": "https://github.com/M-Colley/citysample-carla",
@@ -106,6 +151,15 @@
     "language": "Python",
     "role": "built",
     "merged_prs": 0
+  },
+  {
+    "name": "mujoco",
+    "owner": "google-deepmind",
+    "url": "https://github.com/google-deepmind/mujoco",
+    "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+    "language": "C++",
+    "role": "contributing",
+    "merged_prs": 9
   },
   {
     "name": "embodied-ui",
@@ -117,12 +171,30 @@
     "merged_prs": 0
   },
   {
+    "name": "carla",
+    "owner": "carla-simulator",
+    "url": "https://github.com/carla-simulator/carla",
+    "description": "Open-source simulator for autonomous driving research.",
+    "language": "C++",
+    "role": "contributing",
+    "merged_prs": 9
+  },
+  {
     "name": "reprobe",
     "owner": "M-Colley",
     "url": "https://github.com/M-Colley/reprobe",
     "description": "Docker-sandboxed reproducibility checks mapped to ACM and FAIR badges",
     "language": "Python",
     "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "locci",
+    "owner": "computationalinteraction",
+    "url": "https://github.com/computationalinteraction/locci",
+    "description": "Living and Open Curriculum on Computational Interaction",
+    "language": "",
+    "role": "contributing",
     "merged_prs": 0
   },
   {
