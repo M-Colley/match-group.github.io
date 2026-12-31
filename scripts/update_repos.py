@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate _data/repos.json for the repository carousel on the home page.
 
-"Built by us": public, non-fork repositories owned by `user`, plus the `built` list in
-scripts/repos_config.yml (co-developed repositories owned by others).
+"Built by us": the highlighted repositories in the `built` list of scripts/repos_config.yml, in that order.
 "Contributing": repositories owned by others in which `user` has at least `min_merged_prs`
 merged pull requests (GitHub search API), plus the `contributing` list in the config.
 
@@ -20,6 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
+from datetime import date, timedelta
 from itertools import zip_longest
 from pathlib import Path
 
@@ -52,6 +52,43 @@ def get(path: str, params: dict | None = None):
             raise
 
 
+def search_page(query: str, page: int) -> dict:
+    time.sleep(2.2)  # search API limit: 30 requests per minute
+    return get("/search/issues", {"q": query, "per_page": 100, "page": page}) or {}
+
+
+def merged_pr_counts(user: str) -> Counter:
+    """Count merged PRs by `user` per repository owned by others (lower-case owner/repo).
+
+    The search API returns at most 1000 results per query, so a merge-date range with more
+    results is split in half until every part fits.
+    """
+    counts: Counter = Counter()
+    base = f"author:{user} type:pr is:merged -user:{user}"
+
+    def search(start: date, end: date) -> None:
+        query = f"{base} merged:{start.isoformat()}..{end.isoformat()}"
+        res = search_page(query, 1)
+        total = res.get("total_count", 0)
+        if total > 1000 and start < end:
+            mid = start + (end - start) // 2
+            search(start, mid)
+            search(mid + timedelta(days=1), end)
+            return
+        if total > 1000:
+            print(f"warning: {total} merged PRs on {start}; counts for that day cover 1000", file=sys.stderr)
+        items, page = res.get("items", []), 1
+        while True:
+            counts.update(i["repository_url"].split("/repos/", 1)[1].lower() for i in items)
+            if len(items) < 100 or page == 10:
+                return
+            page += 1
+            items = search_page(query, page).get("items", [])
+
+    search(date(2008, 1, 1), date.today() + timedelta(days=1))
+    return counts
+
+
 def entry(repo: dict, role: str, merged: int, descriptions: dict) -> dict:
     return {
         "name": repo["name"],
@@ -72,52 +109,26 @@ def main() -> None:
     descriptions = {k.lower(): v for k, v in (cfg.get("descriptions") or {}).items()}
     min_merged = int(cfg.get("min_merged_prs", 1))
 
-    # Public repositories owned by `user`. Forks are skipped: their upstreams count via merged PRs.
-    owned, page = [], 1
-    while batch := get(f"/users/{user}/repos", {"type": "owner", "per_page": 100, "page": page}):
-        owned += batch
-        page += 1
-    owned = [r for r in owned if not r["fork"] and not r["private"]
-             and (cfg.get("include_archived") or not r["archived"])]
+    merged = merged_pr_counts(user)
 
-    # Merged pull requests by `user` in repositories owned by others.
-    merged: Counter = Counter()
-    query = f"author:{user} type:pr is:merged -user:{user}"
-    res: dict = {}
-    for page in range(1, 11):  # the search API returns at most 1000 results
-        res = get("/search/issues", {"q": query, "per_page": 100, "page": page}) or {}
-        items = res.get("items", [])
-        merged.update(i["repository_url"].split("/repos/", 1)[1].lower() for i in items)
-        if len(items) < 100:
-            break
-        time.sleep(2.5)  # search API limit: 30 requests per minute
-    if res.get("total_count", 0) > 1000:
-        print(f"warning: {res['total_count']} merged PRs; counts cover the first 1000", file=sys.stderr)
+    # Highlighted repositories we build (config order), then upstream repositories (most merged PRs first).
+    built_names = [name.lower() for name in cfg.get("built") or []]
+    contrib_names = [name.lower() for name in cfg.get("contributing") or []]
+    contrib_names += [name for name, count in merged.most_common() if count >= min_merged]
+    built, contrib, seen = [], [], set()
+    for names, role, target in ((built_names, "built", built), (contrib_names, "contributing", contrib)):
+        for name in names:
+            if name in seen or name in exclude:
+                continue
+            seen.add(name)
+            repo = get(f"/repos/{name}")
+            if not repo or repo.get("private"):
+                print(f"skipped {name}: not found or private", file=sys.stderr)
+                continue
+            target.append(entry(repo, role, merged.get(name, 0), descriptions))
+    contrib.sort(key=lambda e: (-e["merged_prs"], -e["stars"], e["name"].lower()))
 
-    repos: dict[str, dict] = {}
-    for r in owned:
-        if r["full_name"].lower() not in exclude:
-            repos[r["full_name"].lower()] = entry(r, "built", merged.get(r["full_name"].lower(), 0), descriptions)
-
-    wanted = {name.lower(): "built" for name in cfg.get("built") or []}
-    for name in cfg.get("contributing") or []:
-        wanted.setdefault(name.lower(), "contributing")
-    for name, count in merged.items():
-        if count >= min_merged:
-            wanted.setdefault(name, "contributing")
-    for name, role in wanted.items():
-        if name in repos or name in exclude:
-            continue
-        repo = get(f"/repos/{name}")
-        if not repo or repo.get("private"):
-            print(f"skipped {name}: not found or private", file=sys.stderr)
-            continue
-        repos[name] = entry(repo, role, merged.get(name, 0), descriptions)
-
-    # Alternate built (most starred first) and contributed (most merged PRs first) repositories.
-    built = sorted((e for e in repos.values() if e["role"] == "built"), key=lambda e: (-e["stars"], e["name"].lower()))
-    contrib = sorted((e for e in repos.values() if e["role"] != "built"),
-                     key=lambda e: (-e["merged_prs"], -e["stars"], e["name"].lower()))
+    # Alternate built and contributed repositories so both kinds appear early in the carousel.
     items = [e for pair in zip_longest(built, contrib) for e in pair if e]
     for e in items:
         e.pop("stars")

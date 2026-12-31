@@ -108,8 +108,8 @@ File: [`_data/news.yml`](_data/news.yml). Newest first, at the top:
 
 ## Repository carousel (home page)
 
-The carousel lists our public GitHub repositories and every upstream repository with a merged pull
-request by Mark. [`scripts/update_repos.py`](scripts/update_repos.py) regenerates `_data/repos.json`
+The carousel lists our highlighted repositories (the `built` list in `scripts/repos_config.yml`) and
+every upstream repository with more than 50 merged pull requests by Mark (`min_merged_prs`). [`scripts/update_repos.py`](scripts/update_repos.py) regenerates `_data/repos.json`
 from the GitHub API; do not edit `_data/repos.json` by hand. The *Update repository carousel* workflow
 runs the script every Monday and commits the result. To include, exclude, or re-describe a repository,
 edit [`scripts/repos_config.yml`](scripts/repos_config.yml) and commit: the workflow then runs

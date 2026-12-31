@@ -1,30 +1,12 @@
 [
   {
-    "name": "pedsumo",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/pedsumo",
-    "description": "Eclipse SUMO extension for automated vehicle and pedestrian interaction (HRI 2024)",
-    "language": "HTML",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "canmatrix",
-    "owner": "ebroecker",
-    "url": "https://github.com/ebroecker/canmatrix",
-    "description": "Converting Can (Controller Area Network) Database Formats .arxml .dbc .dbf .kcd ...",
+    "name": "Interactive-Bayesian-Optimization",
+    "owner": "Pascal-Jansen",
+    "url": "https://github.com/Pascal-Jansen/Interactive-Bayesian-Optimization",
+    "description": "iBO: single- and multi-objective human-in-the-loop Bayesian optimisation for Unity, Unreal Engine, and Python",
     "language": "Python",
-    "role": "contributing",
-    "merged_prs": 42
-  },
-  {
-    "name": "uniteye",
-    "owner": "wgnrto",
-    "url": "https://github.com/wgnrto/uniteye",
-    "description": "Cross-platform webcam eye tracking for Unity (MuC 2024)",
-    "language": "C#",
     "role": "built",
-    "merged_prs": 0
+    "merged_prs": 17
   },
   {
     "name": "myosuite",
@@ -33,79 +15,7 @@
     "description": "MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 27
-  },
-  {
-    "name": "Interactive-Bayesian-Optimization",
-    "owner": "Pascal-Jansen",
-    "url": "https://github.com/Pascal-Jansen/Interactive-Bayesian-Optimization",
-    "description": "iBO: single- and multi-objective human-in-the-loop Bayesian optimisation for Unity, Unreal Engine, and Python",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 6
-  },
-  {
-    "name": "fetwfePackage",
-    "owner": "gregfaletto",
-    "url": "https://github.com/gregfaletto/fetwfePackage",
-    "description": "Implementation of fused extended two-way fixed effects (Faletto 2024)",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 25
-  },
-  {
-    "name": "uam-sumo",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/uam-sumo",
-    "description": "Eclipse SUMO extension for urban air mobility (HRI 2025)",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "season",
-    "owner": "agbarnett",
-    "url": "https://github.com/agbarnett/season",
-    "description": "R package to run seasonal analyses",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 17
-  },
-  {
-    "name": "sumo-micromobility",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/sumo-micromobility",
-    "description": "Eclipse SUMO extension for sidewalk micromobility",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "sumo",
-    "owner": "eclipse-sumo",
-    "url": "https://github.com/eclipse-sumo/sumo",
-    "description": "Eclipse SUMO is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks. It allows for intermodal simulation including pedestrians and comes with a large set of tools for scenario creation.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 15
-  },
-  {
-    "name": "HUD-SUMO",
-    "owner": "Pascal-Jansen",
-    "url": "https://github.com/Pascal-Jansen/HUD-SUMO",
-    "description": "Eclipse SUMO extension for in-vehicle head-up displays",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "datasketch",
-    "owner": "ekzhu",
-    "url": "https://github.com/ekzhu/datasketch",
-    "description": "MinHash, LSH, LSH Forest, Weighted MinHash, HyperLogLog, HyperLogLog++, LSH Ensemble and HNSW",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 15
+    "merged_prs": 319
   },
   {
     "name": "mechcheck",
@@ -117,85 +27,13 @@
     "merged_prs": 0
   },
   {
-    "name": "gdsfactory",
-    "owner": "gdsfactory",
-    "url": "https://github.com/gdsfactory/gdsfactory",
-    "description": "A Python library for designing chips (Photonics, Analog, Quantum, MEMS), PCBs, and 3D-printable objects. We aim to make hardware design accessible, intuitive, and fun—empowering everyone to build the future.",
+    "name": "sumo",
+    "owner": "eclipse-sumo",
+    "url": "https://github.com/eclipse-sumo/sumo",
+    "description": "Eclipse SUMO is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks. It allows for intermodal simulation including pedestrians and comes with a large set of tools for scenario creation.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 14
-  },
-  {
-    "name": "citysample-carla",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/citysample-carla",
-    "description": "Epic's City Sample (Unreal Engine 5.8) as a CARLA map with RGB, depth, LiDAR, and segmentation",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "py_trees",
-    "owner": "splintered-reality",
-    "url": "https://github.com/splintered-reality/py_trees",
-    "description": "Python implementation of behaviour trees.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 14
-  },
-  {
-    "name": "colley-dissertation",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/colley-dissertation",
-    "description": "Source Code for the dissertation of Mark Colley entitiled \"Calibrating Trust in Automated Vehicles - Theoretical, Design, and Empirical Insights into Effects of Visualizations on Trust\" (tbd)",
-    "language": "Jupyter Notebook",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "lcapy",
-    "owner": "mph-",
-    "url": "https://github.com/mph-/lcapy",
-    "description": "Lcapy is a Python package for symbolic linear circuit analysis and signal processing.  It uses SymPy for symbolic mathematics.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 14
-  },
-  {
-    "name": "overleaf-template-updater",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/overleaf-template-updater",
-    "description": "Updates stale LaTeX templates via three-way merge",
-    "language": "JavaScript",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "tidySEM",
-    "owner": "cjvanlissa",
-    "url": "https://github.com/cjvanlissa/tidySEM",
-    "description": "",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 14
-  },
-  {
-    "name": "user-interface-metrics",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/user-interface-metrics",
-    "description": "User Interface Metrics (UIM): computational metrics for GUI screenshots and DOM snapshots, based on Aalto Interface Metrics (AIM)",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pyxcp",
-    "owner": "christoph2",
-    "url": "https://github.com/christoph2/pyxcp",
-    "description": "ASAM XCP in Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 13
+    "merged_prs": 167
   },
   {
     "name": "botorch-rust",
@@ -207,13 +45,13 @@
     "merged_prs": 0
   },
   {
-    "name": "PynamoDB",
-    "owner": "pynamodb",
-    "url": "https://github.com/pynamodb/PynamoDB",
-    "description": "A pythonic interface to Amazon's DynamoDB",
-    "language": "Python",
+    "name": "insight",
+    "owner": "easystats",
+    "url": "https://github.com/easystats/insight",
+    "description": ":crystal_ball: Easy access to model information for various model objects",
+    "language": "R",
     "role": "contributing",
-    "merged_prs": 12
+    "merged_prs": 98
   },
   {
     "name": "colleyRstats",
@@ -225,175 +63,13 @@
     "merged_prs": 0
   },
   {
-    "name": "SoCo",
-    "owner": "SoCo",
-    "url": "https://github.com/SoCo/SoCo",
-    "description": "SoCo (Sonos Controller) is a Python library for programmatic control of Sonos systems",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 12
-  },
-  {
-    "name": "myosuite-soma",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/myosuite-soma",
-    "description": "Pose-conditioned 3D muscle and skin anatomy for MyoSuite",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "PyTables",
-    "owner": "PyTables",
-    "url": "https://github.com/PyTables/PyTables",
-    "description": "A Python package to manage extremely large amounts of data",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 12
-  },
-  {
-    "name": "bvi-auditory-hav",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/bvi-auditory-hav",
-    "description": "",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
     "name": "CityLearn",
     "owner": "citylearn-project",
     "url": "https://github.com/citylearn-project/CityLearn",
     "description": "Open-source Gymnasium environment for energy coordination and demand response in buildings and energy communities, with PV, batteries, electric vehicles, thermostats, and flexible loads. Compare controllers, from simple rules to reinforcement learning, on the same scenarios and KPIs. An LF Energy Sandbox project.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 12
-  },
-  {
-    "name": "dbo-torch",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/dbo-torch",
-    "description": "Dynamic Bayesian optimisation on BoTorch for objectives that drift with user learning and fatigue",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pyxdf",
-    "owner": "xdf-modules",
-    "url": "https://github.com/xdf-modules/pyxdf",
-    "description": "Python package for working with XDF files",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 12
-  },
-  {
-    "name": "team-formation",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/team-formation",
-    "description": "Optimal student project teams with OR-Tools CP-SAT",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "wfdb-python",
-    "owner": "MIT-LCP",
-    "url": "https://github.com/MIT-LCP/wfdb-python",
-    "description": "Native Python WFDB package",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 11
-  },
-  {
-    "name": "Bayesian-Optimization-for-Game-Engines",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/Bayesian-Optimization-for-Game-Engines",
-    "description": "Human-in-the-loop Bayesian optimisation packages for Unity and Unreal Engine",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "OnnxSlim",
-    "owner": "inisis",
-    "url": "https://github.com/inisis/OnnxSlim",
-    "description": "A Toolkit to Help Optimize Onnx Model",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 11
-  },
-  {
-    "name": "FACT-AV",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/FACT-AV",
-    "description": "",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "airportr",
-    "owner": "dshkol",
-    "url": "https://github.com/dshkol/airportr",
-    "description": "Lightweight package for airport data and convenience tools to do common airport-data related tasks",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 11
-  },
-  {
-    "name": "hitl-mobo-robustness-tests",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/hitl-mobo-robustness-tests",
-    "description": "",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "vectorbt",
-    "owner": "polakowo",
-    "url": "https://github.com/polakowo/vectorbt",
-    "description": "The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 10
-  },
-  {
-    "name": "lpm-sampling",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/lpm-sampling",
-    "description": "Spatially balanced Local Pivotal Method sampling and balance diagnostics",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pedant",
-    "owner": "wurli",
-    "url": "https://github.com/wurli/pedant",
-    "description": "Transform code from using implicit function calls to explicit using the double-colon operator.",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 10
-  },
-  {
-    "name": "MailDates",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/MailDates",
-    "description": "Review dates from an email, save them to Outlook, and export the edited events as an ICS file. Local inference on Windows.",
-    "language": "TypeScript",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "cSEM",
-    "owner": "FloSchuberth",
-    "url": "https://github.com/FloSchuberth/cSEM",
-    "description": "Composite-based SEM",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 10
+    "merged_prs": 66
   },
   {
     "name": "myosuite-shadow",
@@ -405,84 +81,228 @@
     "merged_prs": 0
   },
   {
-    "name": "common",
-    "owner": "dbosak01",
-    "url": "https://github.com/dbosak01/common",
-    "description": "Functions that should be in Base R but are not.",
+    "name": "performance",
+    "owner": "easystats",
+    "url": "https://github.com/easystats/performance",
+    "description": ":muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...)",
     "language": "R",
     "role": "contributing",
-    "merged_prs": 10
+    "merged_prs": 65
   },
   {
-    "name": "oss-sweep",
+    "name": "pedsumo",
     "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/oss-sweep",
-    "description": "Local CLI and reusable agent skill for focused open source maintenance with Codex, Claude Code and Antigravity.",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "folium",
-    "owner": "python-visualization",
-    "url": "https://github.com/python-visualization/folium",
-    "description": "Python Data. Leaflet.js Maps.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 9
-  },
-  {
-    "name": "accessibility-distribution-meta",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/accessibility-distribution-meta",
-    "description": "",
+    "url": "https://github.com/M-Colley/pedsumo",
+    "description": "Eclipse SUMO extension for automated vehicle and pedestrian interaction (HRI 2024)",
     "language": "HTML",
     "role": "built",
     "merged_prs": 0
   },
   {
-    "name": "pymodbus",
-    "owner": "pymodbus-dev",
-    "url": "https://github.com/pymodbus-dev/pymodbus",
-    "description": "A full modbus protocol written in python",
-    "language": "Python",
+    "name": "report",
+    "owner": "easystats",
+    "url": "https://github.com/easystats/report",
+    "description": ":scroll: :tada: Automated reporting of objects in R",
+    "language": "R",
     "role": "contributing",
-    "merged_prs": 9
+    "merged_prs": 51
   },
   {
-    "name": "agent-standards",
+    "name": "VIP-Sim2",
     "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/agent-standards",
-    "description": "",
+    "url": "https://github.com/M-Colley/VIP-Sim2",
+    "description": "Gaze-contingent simulation of 21 vision impairment symptoms (UIST 2025)",
+    "language": "C#",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "myo_sim",
+    "owner": "MyoHub",
+    "url": "https://github.com/MyoHub/myo_sim",
+    "description": "Musculoskeletal Models in MuJoCo",
+    "language": "Python",
+    "role": "contributing",
+    "merged_prs": 38
+  },
+  {
+    "name": "uam-sumo",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/uam-sumo",
+    "description": "Eclipse SUMO extension for urban air mobility (HRI 2025)",
     "language": "Python",
     "role": "built",
     "merged_prs": 0
   },
   {
-    "name": "ttkbootstrap",
-    "owner": "israel-dryer",
-    "url": "https://github.com/israel-dryer/ttkbootstrap",
-    "description": "Modern themes for Tkinter.  Sleek, responsive styles inspired by Bootstrap. Includes ready-to-use widgets, 30+ themes, and tools for building beautiful, cross-platform desktop apps with ease.",
+    "name": "newton",
+    "owner": "newton-physics",
+    "url": "https://github.com/newton-physics/newton",
+    "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
     "language": "Python",
     "role": "contributing",
-    "merged_prs": 9
+    "merged_prs": 17
   },
   {
-    "name": "av-information-withdrawal-study",
+    "name": "citysample-carla",
     "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/av-information-withdrawal-study",
-    "description": "De-identified data, R analysis pipeline, structured corpus, and simulation stimuli for five-session AV information-withdrawal study",
-    "language": "TeX",
+    "url": "https://github.com/M-Colley/citysample-carla",
+    "description": "Epic's City Sample (Unreal Engine 5.8) as a CARLA map with RGB, depth, LiDAR, and segmentation",
+    "language": "Python",
     "role": "built",
     "merged_prs": 0
   },
   {
-    "name": "pyfaidx",
-    "owner": "mdshw5",
-    "url": "https://github.com/mdshw5/pyfaidx",
-    "description": "Efficient pythonic random access to fasta subsequences",
-    "language": "Python",
+    "name": "mujoco",
+    "owner": "google-deepmind",
+    "url": "https://github.com/google-deepmind/mujoco",
+    "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+    "language": "C++",
     "role": "contributing",
+    "merged_prs": 9
+  },
+  {
+    "name": "embodied-ui",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/embodied-ui",
+    "description": "Contact-operated buttons, knobs, pedals, and touchscreens in MuJoCo, bridged to Unity and CARLA",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "carla",
+    "owner": "carla-simulator",
+    "url": "https://github.com/carla-simulator/carla",
+    "description": "Open-source simulator for autonomous driving research.",
+    "language": "C++",
+    "role": "contributing",
+    "merged_prs": 9
+  },
+  {
+    "name": "reprobe",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/reprobe",
+    "description": "Docker-sandboxed reproducibility checks mapped to ACM and FAIR badges",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "locci",
+    "owner": "computationalinteraction",
+    "url": "https://github.com/computationalinteraction/locci",
+    "description": "Living and Open Curriculum on Computational Interaction",
+    "language": "",
+    "role": "contributing",
+    "merged_prs": 0
+  },
+  {
+    "name": "dbo-torch",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/dbo-torch",
+    "description": "Dynamic Bayesian optimisation on BoTorch for objectives that drift with user learning and fatigue",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "HUD-SUMO",
+    "owner": "Pascal-Jansen",
+    "url": "https://github.com/Pascal-Jansen/HUD-SUMO",
+    "description": "Eclipse SUMO extension for in-vehicle head-up displays",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "myosuite-carla",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/myosuite-carla",
+    "description": "Muscle-actuated driver operating physical pedals and a steering wheel in CARLA",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "embodied-human",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/embodied-human",
+    "description": "Coupled sensorimotor, cognitive, and trust modules evaluated against human benchmarks",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "myosuite-soma",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/myosuite-soma",
+    "description": "Pose-conditioned 3D muscle and skin anatomy for MyoSuite",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "openbo-rust",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/openbo-rust",
+    "description": "Standalone transfer and continual Bayesian optimisation in Rust",
+    "language": "Rust",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "lpm-sampling",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/lpm-sampling",
+    "description": "Spatially balanced Local Pivotal Method sampling and balance diagnostics",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "sumo-micromobility",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/sumo-micromobility",
+    "description": "Eclipse SUMO extension for sidewalk micromobility",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "mobility-energy-cosim",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/mobility-energy-cosim",
+    "description": "Co-simulation of SUMO and CityLearn for automated EV energy dispatch",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "v2x-interop",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/v2x-interop",
+    "description": "Vehicle-to-grid interfaces for ISO 15118-20, OCPP 2.1, and OpenADR 3.0",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "Bayesian-Optimization-for-Game-Engines",
+    "owner": "M-Colley",
+    "url": "https://github.com/M-Colley/Bayesian-Optimization-for-Game-Engines",
+    "description": "Human-in-the-loop Bayesian optimisation packages for Unity and Unreal Engine",
+    "language": "Python",
+    "role": "built",
+    "merged_prs": 0
+  },
+  {
+    "name": "uniteye",
+    "owner": "wgnrto",
+    "url": "https://github.com/wgnrto/uniteye",
+    "description": "Cross-platform webcam eye tracking for Unity (MuC 2024)",
+    "language": "C#",
+    "role": "built",
     "merged_prs": 9
   },
   {
@@ -495,2334 +315,21 @@
     "merged_prs": 0
   },
   {
-    "name": "dlstats",
-    "owner": "GuangchuangYu",
-    "url": "https://github.com/GuangchuangYu/dlstats",
-    "description": ":arrow_down: download stats of R packages",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 9
-  },
-  {
-    "name": "eHMI-Japan-Germany-HITL-MOBO-2026",
+    "name": "overleaf-template-updater",
     "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/eHMI-Japan-Germany-HITL-MOBO-2026",
-    "description": "",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "mycli",
-    "owner": "dbcli",
-    "url": "https://github.com/dbcli/mycli",
-    "description": "Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 8
-  },
-  {
-    "name": "ehmi-optimization-chi25-data",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/ehmi-optimization-chi25-data",
-    "description": "",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "psychopy",
-    "owner": "psychopy",
-    "url": "https://github.com/psychopy/psychopy",
-    "description": "For running psychology and neuroscience experiments",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 8
-  },
-  {
-    "name": "embodied-human",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/embodied-human",
-    "description": "Coupled sensorimotor, cognitive, and trust modules evaluated against human benchmarks",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "scikit-rf",
-    "owner": "scikit-rf",
-    "url": "https://github.com/scikit-rf/scikit-rf",
-    "description": "RF and Microwave Engineering Scikit",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 8
-  },
-  {
-    "name": "embodied-ui",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/embodied-ui",
-    "description": "Contact-operated buttons, knobs, pedals, and touchscreens in MuJoCo, bridged to Unity and CARLA",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "jMetalPy",
-    "owner": "jMetal",
-    "url": "https://github.com/jMetal/jMetalPy",
-    "description": "A framework for single/multi-objective optimization with metaheuristics",
-    "language": "Jupyter Notebook",
-    "role": "contributing",
-    "merged_prs": 8
-  },
-  {
-    "name": "independent-research-use",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/independent-research-use",
-    "description": "A Chrome extension for reviewing OpenAlex citations and documenting independent research use over five years.",
+    "url": "https://github.com/M-Colley/overleaf-template-updater",
+    "description": "Updates stale LaTeX templates via three-way merge",
     "language": "JavaScript",
     "role": "built",
     "merged_prs": 0
   },
   {
-    "name": "ChainLadder",
-    "owner": "mages",
-    "url": "https://github.com/mages/ChainLadder",
-    "description": "Claims reserving models in R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 8
-  },
-  {
-    "name": "mobility-energy-cosim",
+    "name": "team-formation",
     "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/mobility-energy-cosim",
-    "description": "Co-simulation of SUMO and CityLearn for automated EV energy dispatch",
+    "url": "https://github.com/M-Colley/team-formation",
+    "description": "Optimal student project teams with OR-Tools CP-SAT",
     "language": "Python",
     "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "snahelper",
-    "owner": "schochastics",
-    "url": "https://github.com/schochastics/snahelper",
-    "description": "Rstudio Addin for Network Analysis and Visualization",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 8
-  },
-  {
-    "name": "Monocular-OSM-Localization",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/Monocular-OSM-Localization",
-    "description": "",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "wenet",
-    "owner": "wenet-e2e",
-    "url": "https://github.com/wenet-e2e/wenet",
-    "description": "Production First and Production Ready End-to-End Speech Recognition Toolkit",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "motion-sickness-benchmark",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/motion-sickness-benchmark",
-    "description": "Open benchmark of motion sickness models on plug-in datasets, with a closed-loop track for mitigation optimisers.",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "vedo",
-    "owner": "marcomusy",
-    "url": "https://github.com/marcomusy/vedo",
-    "description": "A python module for scientific analysis of 3D data based on VTK and Numpy",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "motion-sickness-models",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/motion-sickness-models",
-    "description": "Reference implementations of published motion sickness models (ISO 2631-1 MSDV, McCauley, Oman, subjective vertical conflict) on shared, tested helpers.",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "PyPOTS",
-    "owner": "WenjieDu",
-    "url": "https://github.com/WenjieDu/PyPOTS",
-    "description": "A Python toolkit/library for real-world machine/deep learning & data mining on partially-observed time series, with 50+ SOTA neural network models for scientific analysis tasks (imputation, classification, clustering, forecasting, anomaly detection, cleaning) on incomplete industrial irregularly-sampled multivariate TS with NaN missing values",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "myosuite-agentic-tools",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/myosuite-agentic-tools",
-    "description": "MCP server and vetted operational skills for agentic MyoSuite workflows",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pyroomacoustics",
-    "owner": "LCAV",
-    "url": "https://github.com/LCAV/pyroomacoustics",
-    "description": "Pyroomacoustics is a package for audio signal processing for indoor applications. It was developed as a fast prototyping platform for beamforming algorithms in indoor scenarios.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "myosuite-carla",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/myosuite-carla",
-    "description": "Muscle-actuated driver operating physical pedals and a steering wheel in CARLA",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "cyclopts",
-    "owner": "BrianPugh",
-    "url": "https://github.com/BrianPugh/cyclopts",
-    "description": "Intuitive, easy CLIs based on python type hints.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "myosuite-reaf",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/myosuite-reaf",
-    "description": "MyoSuite musculoskeletal environments on Google DeepMind reaf-sim + mujoco_playground (PyTorch, MuJoCo 4, MuJoCo Warp)",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "tidyplots",
-    "owner": "jbengler",
-    "url": "https://github.com/jbengler/tidyplots",
-    "description": "Tidy Plots for Scientific Papers",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "online-mobo-service",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/online-mobo-service",
-    "description": "",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "tidyHeatmap",
-    "owner": "stemangiola",
-    "url": "https://github.com/stemangiola/tidyHeatmap",
-    "description": "Draw heatmap simply using a tidy data frame",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "openbo-rust",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/openbo-rust",
-    "description": "Standalone transfer and continual Bayesian optimisation in Rust",
-    "language": "Rust",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pdb2pqr",
-    "owner": "Electrostatics",
-    "url": "https://github.com/Electrostatics/pdb2pqr",
-    "description": "PDB2PQR - determining titration states, adding missing atoms, and assigning charges/radii to biomolecules.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "opticarvis-data",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/opticarvis-data",
-    "description": "",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "btergm",
-    "owner": "leifeld-lab",
-    "url": "https://github.com/leifeld-lab/btergm",
-    "description": "Temporal Exponential Random Graph Models by Bootstrapped Pseudolikelihood",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "optimization-test-functions",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/optimization-test-functions",
-    "description": "Canonical global-optimization benchmarks and classical psychophysical laws for JavaScript. Per-axis domains, known optima, zero dependencies.",
-    "language": "JavaScript",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "DTComPair",
-    "owner": "chstock",
-    "url": "https://github.com/chstock/DTComPair",
-    "description": "Comparison of Binary Diagnostic Tests in a Paired Study Design",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 7
-  },
-  {
-    "name": "oss-sweep-home",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/oss-sweep-home",
-    "description": "Volunteer desktop client for OSS Sweep. Set token limits, propose small fixes and verify regressions in isolated containers.",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "lizard",
-    "owner": "terryyin",
-    "url": "https://github.com/terryyin/lizard",
-    "description": "A simple code complexity analyser without caring about the C/C++ header files or Java imports, supports most of the popular languages.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "reprobe",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/reprobe",
-    "description": "Docker-sandboxed reproducibility checks mapped to ACM and FAIR badges",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "cantools",
-    "owner": "cantools",
-    "url": "https://github.com/cantools/cantools",
-    "description": "CAN bus tools.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "roads-chi25-data",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/roads-chi25-data",
-    "description": "",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "yappi",
-    "owner": "sumerc",
-    "url": "https://github.com/sumerc/yappi",
-    "description": "Yet Another Python Profiler, but this time multithreading, asyncio and gevent aware.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "shed-some-fear-data",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/shed-some-fear-data",
-    "description": "Data for CHI Paper on \"Shed Some Fear\"",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "Music-Source-Separation-Training",
-    "owner": "ZFTurbo",
-    "url": "https://github.com/ZFTurbo/Music-Source-Separation-Training",
-    "description": "Repository for training models for music source separation.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "zero-exposure-safety-bench",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/zero-exposure-safety-bench",
-    "description": "Zero-exposure multimodal safety benchmark for graphic violence and child abuse detection cascades",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "stockstats",
-    "owner": "jealous",
-    "url": "https://github.com/jealous/stockstats",
-    "description": "Supply a wrapper ``StockDataFrame`` based on the ``pandas.DataFrame`` with inline stock statistics/indicators support.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "3d-display-comp-vehicle",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/3d-display-comp-vehicle",
-    "description": "Code for publication:",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "psd-tools",
-    "owner": "psd-tools",
-    "url": "https://github.com/psd-tools/psd-tools",
-    "description": "Python package for reading Adobe Photoshop PSD files",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "ai4realnet-atc-ppo",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/ai4realnet-atc-ppo",
-    "description": "Team MATCH entry to the AI4REALNET BlueSky-Gym ATC competition: PPO entity-transformer policy, batched BlueSky trainer, per-episode results and report",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "K3D-jupyter",
-    "owner": "K3D-tools",
-    "url": "https://github.com/K3D-tools/K3D-jupyter",
-    "description": "WebGL 3D plotting for Jupyter: meshes, isosurfaces, volumes, voxels and point clouds from NumPy arrays, with a path-traced cinematic renderer.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "ehmi-for-all-chi26-data",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/ehmi-for-all-chi26-data",
-    "description": "",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "python-osc",
-    "owner": "attwad",
-    "url": "https://github.com/attwad/python-osc",
-    "description": "Open Sound Control server and client in pure python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "embodied-xr-bridge",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/embodied-xr-bridge",
-    "description": "Bidirectional Unity XRI to MuJoCo scene bridge, YawVR3 motion-cueing washout filter, and OpenXR reference-space motion compensation.",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "mjswan",
-    "owner": "ttktjmt",
-    "url": "https://github.com/ttktjmt/mjswan",
-    "description": "MuJoco Simulation on WebAssembly with Neural networks",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "eye-tracking-pipeline",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/eye-tracking-pipeline",
-    "description": "A customizable pipeline for eye tracking in the wild via Grounded Segment Anything",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "equilib",
-    "owner": "haruishi43",
-    "url": "https://github.com/haruishi43/equilib",
-    "description": "🌎→🗾Equirectangular (360/panoramic) image processing library for Python with minimal dependencies only using Numpy and PyTorch",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "fair-study-packager",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/fair-study-packager",
-    "description": "Automated face and transcript PII de-identification and FAIR RO-Crate, Frictionless, and DataCite v4.5 packaging for empirical human-subjects studies",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pyomeca",
-    "owner": "pyomeca",
-    "url": "https://github.com/pyomeca/pyomeca",
-    "description": "Python toolbox for biomechanics analysis",
-    "language": "Jupyter Notebook",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "Generative-CityLearn-Agents",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/Generative-CityLearn-Agents",
-    "description": "Generative LLM Agents for CityLearn Building & Energy-Community Simulation, modeled after Generative-Traffic-Agents (GTA)",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "ffscrapr",
-    "owner": "ffverse",
-    "url": "https://github.com/ffverse/ffscrapr",
-    "description": "R API Client for Fantasy Football League Platforms",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "HF-EP",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/HF-EP",
-    "description": "",
-    "language": "HTML",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pytrilogy",
-    "owner": "trilogy-data",
-    "url": "https://github.com/trilogy-data/pytrilogy",
-    "description": "Can we improve the best language for data analytics? Strongly typed, composable, cross-engine SQL. More declarative and expressive, safer, and simpler for humans and agents.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "humanai-coordination",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/humanai-coordination",
-    "description": "Owner-authorized coordination between personal agents and supplier agents",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "chk",
-    "owner": "poissonconsulting",
-    "url": "https://github.com/poissonconsulting/chk",
-    "description": "An R package for developers to check user-supplied function arguments",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "humanai-twin",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/humanai-twin",
-    "description": "Owner-controlled multimodal memory and personal image generation for HCI and ML research",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "rgoogleads",
-    "owner": "selesnow",
-    "url": "https://github.com/selesnow/rgoogleads",
-    "description": "R package for loading data from Google Ads API",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 6
-  },
-  {
-    "name": "interdependence-marl",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/interdependence-marl",
-    "description": "Ability-Diverse Collaboration in Multi-Agent Reinforcement Learning via Interdependence Theory",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "rembg",
-    "owner": "danielgatis",
-    "url": "https://github.com/danielgatis/rembg",
-    "description": "Rembg is a tool to remove images background",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "levels-of-autonomy-assistants",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/levels-of-autonomy-assistants",
-    "description": "",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "sahi",
-    "owner": "obss",
-    "url": "https://github.com/obss/sahi",
-    "description": "Framework agnostic sliced/tiled inference + interactive ui + error analysis plots",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "longitudinal_usa_germany_eHMI_comparison",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/longitudinal_usa_germany_eHMI_comparison",
-    "description": "",
-    "language": "R",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "GLiNER",
-    "owner": "urchade",
-    "url": "https://github.com/urchade/GLiNER",
-    "description": "Generalist and Lightweight Model for Named Entity Recognition (Extract any entity types from texts)",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "open-road-extraction",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/open-road-extraction",
-    "description": "Open reimplementation of weakly supervised road extraction from OpenStreetMap labels (Bonafilia et al., 2019), an ablation of 2021 to 2026 methods, and a prototype for layered road features from aerial imagery.",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "rmarkdown",
-    "owner": "rstudio",
-    "url": "https://github.com/rstudio/rmarkdown",
-    "description": "Dynamic Documents for R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "openpilot-carla",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/openpilot-carla",
-    "description": "Connect openpilot's simulator to CARLA 1.0 for closed-loop driving experiments.",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "chardet",
-    "owner": "chardet",
-    "url": "https://github.com/chardet/chardet",
-    "description": "Python character encoding detector",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "openxr-vr",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/openxr-vr",
-    "description": "Unity 6 LTS OpenXR Pedestrian VR Client (UPM), ZeroMQ/LSL Bridge & Causal Comfort Transformer",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "ComfyUI-RMBG",
-    "owner": "1038lab",
-    "url": "https://github.com/1038lab/ComfyUI-RMBG",
-    "description": "A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "soft-corn-benchmark",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/soft-corn-benchmark",
-    "description": "Benchmark of soft-CORN vs soft-CORAL, ordinal LDL and other losses for set-valued ordinal labels",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pefile",
-    "owner": "erocarrera",
-    "url": "https://github.com/erocarrera/pefile",
-    "description": "pefile is a Python module to read and work with PE (Portable Executable) files",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "SPAT",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/SPAT",
-    "description": "",
-    "language": "JavaScript",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "asyncssh",
-    "owner": "ronf",
-    "url": "https://github.com/ronf/asyncssh",
-    "description": "AsyncSSH is a Python package which provides an asynchronous client and server implementation of the SSHv2 protocol on top of the Python asyncio framework.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "sumo-agentic-tools",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/sumo-agentic-tools",
-    "description": "Local developer tools for Eclipse SUMO through the command line and Model Context Protocol",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "pymunk",
-    "owner": "viblo",
-    "url": "https://github.com/viblo/pymunk",
-    "description": "Pymunk is a easy-to-use pythonic 2d physics library that can be used whenever  you need 2d rigid body physics from Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "thesis-template",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/thesis-template",
-    "description": "A LaTeX thesis template that compiles on day one and checks itself. Ships with zero mechcheck findings.",
-    "language": "TeX",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "kableExtra",
-    "owner": "haozhu233",
-    "url": "https://github.com/haozhu233/kableExtra",
-    "description": "Construct Complex Table with knitr::kable() + pipe.",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "uim-models",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/uim-models",
-    "description": "Training and evaluation of permissively licensed saliency and aesthetics models for User Interface Metrics (UIM)",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "PyXtal",
-    "owner": "MaterSim",
-    "url": "https://github.com/MaterSim/PyXtal",
-    "description": "A code to generate atomic structure with symmetry",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "v2x-interop",
-    "owner": "M-Colley",
-    "url": "https://github.com/M-Colley/v2x-interop",
-    "description": "Vehicle-to-grid interfaces for ISO 15118-20, OCPP 2.1, and OpenADR 3.0",
-    "language": "Python",
-    "role": "built",
-    "merged_prs": 0
-  },
-  {
-    "name": "scikit-posthocs",
-    "owner": "maximtrp",
-    "url": "https://github.com/maximtrp/scikit-posthocs",
-    "description": "Multiple Pairwise Comparisons (Post Hoc) Tests in Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "xArm-Python-SDK",
-    "owner": "xArm-Developer",
-    "url": "https://github.com/xArm-Developer/xArm-Python-SDK",
-    "description": "Python SDK for UFACTORY robots, 850, xArm5/6/7, and Lite6.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "lenstronomy",
-    "owner": "lenstronomy",
-    "url": "https://github.com/lenstronomy/lenstronomy",
-    "description": "Multi-purpose lens modeling software package",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "traceml",
-    "owner": "traceopt-ai",
-    "url": "https://github.com/traceopt-ai/traceml",
-    "description": "Find why PyTorch training is slow, compare runs, and catch performance regressions in CI.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "pyprobables",
-    "owner": "barrust",
-    "url": "https://github.com/barrust/pyprobables",
-    "description": "Probabilistic data structures in python http://pyprobables.readthedocs.io/en/latest/index.html",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "readtext",
-    "owner": "quanteda",
-    "url": "https://github.com/quanteda/readtext",
-    "description": "an R package for reading text files",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "qstylizer",
-    "owner": "blambright",
-    "url": "https://github.com/blambright/qstylizer",
-    "description": "Qt stylesheet generation utility for PyQt/PySide",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "BioPsyKit",
-    "owner": "mad-lab-fau",
-    "url": "https://github.com/mad-lab-fau/BioPsyKit",
-    "description": "A Python package for the analysis of biopsychological data.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "procs",
-    "owner": "dbosak01",
-    "url": "https://github.com/dbosak01/procs",
-    "description": "An R package to simulate some SAS statistical procedures.",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "palr",
-    "owner": "AustralianAntarcticDivision",
-    "url": "https://github.com/AustralianAntarcticDivision/palr",
-    "description": "useful palettes for plotting data",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 5
-  },
-  {
-    "name": "nicegui",
-    "owner": "zauberzeug",
-    "url": "https://github.com/zauberzeug/nicegui",
-    "description": "Create web-based user interfaces with Python. The nice way.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "data-juicer",
-    "owner": "datajuicer",
-    "url": "https://github.com/datajuicer/data-juicer",
-    "description": "Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "nevergrad",
-    "owner": "facebookresearch",
-    "url": "https://github.com/facebookresearch/nevergrad",
-    "description": "A Python toolbox for performing gradient-free optimization",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "sqlacodegen",
-    "owner": "agronholm",
-    "url": "https://github.com/agronholm/sqlacodegen",
-    "description": "Automatic model code generator for SQLAlchemy",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "gym-pybullet-drones",
-    "owner": "learnsyslab",
-    "url": "https://github.com/learnsyslab/gym-pybullet-drones",
-    "description": "PyBullet Gymnasium environments for single and multi-agent reinforcement learning of quadcopter control",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "spikingjelly",
-    "owner": "fangwei123456",
-    "url": "https://github.com/fangwei123456/spikingjelly",
-    "description": "SpikingJelly is an open-source deep learning framework for Spiking Neural Network (SNN) based on PyTorch.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "Minari",
-    "owner": "Farama-Foundation",
-    "url": "https://github.com/Farama-Foundation/Minari",
-    "description": "A standard format for offline reinforcement learning datasets, with popular reference datasets and related utilities",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "performance",
-    "owner": "easystats",
-    "url": "https://github.com/easystats/performance",
-    "description": ":muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...)",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "flake8-bugbear",
-    "owner": "PyCQA",
-    "url": "https://github.com/PyCQA/flake8-bugbear",
-    "description": "A plugin for Flake8 finding likely bugs and design problems in your program. Contains warnings that don't belong in pyflakes and pycodestyle.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "biopandas",
-    "owner": "BioPandas",
-    "url": "https://github.com/BioPandas/biopandas",
-    "description": "Working with molecular structures in pandas DataFrames",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "spectral",
-    "owner": "spectralpython",
-    "url": "https://github.com/spectralpython/spectral",
-    "description": "Python module for hyperspectral image processing",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "Platypus",
-    "owner": "Project-Platypus",
-    "url": "https://github.com/Project-Platypus/Platypus",
-    "description": "A Free and Open Source Python Library for Multiobjective Optimization",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "MixedModels.jl",
-    "owner": "JuliaStats",
-    "url": "https://github.com/JuliaStats/MixedModels.jl",
-    "description": "A Julia package for fitting (statistical) mixed-effects models",
-    "language": "Julia",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "tespy",
-    "owner": "oemof",
-    "url": "https://github.com/oemof/tespy",
-    "description": "Thermal Engineering Systems in Python (TESPy). This package provides a powerful simulation toolkit for thermodynamic modeling of thermal engineering plants such as power plants, heat pumps or refrigeration machines.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "andes",
-    "owner": "CURENT",
-    "url": "https://github.com/CURENT/andes",
-    "description": "Python toolbox / library for power system transient dynamics simulation with symbolic modeling and numerical analysis 🔥",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "scikit-gstat",
-    "owner": "mmaelicke",
-    "url": "https://github.com/mmaelicke/scikit-gstat",
-    "description": "Geostatistical variogram estimation expansion in the scipy style",
-    "language": "Jupyter Notebook",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "simhelpers",
-    "owner": "meghapsimatrix",
-    "url": "https://github.com/meghapsimatrix/simhelpers",
-    "description": "Helper package to assist in running simulation studies",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "whep",
-    "owner": "eduaguilera",
-    "url": "https://github.com/eduaguilera/whep",
-    "description": "Processing agro-environmental data",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 4
-  },
-  {
-    "name": "pyecharts",
-    "owner": "pyecharts",
-    "url": "https://github.com/pyecharts/pyecharts",
-    "description": "🎨 Python Echarts Plotting Library",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "sumy",
-    "owner": "miso-belica",
-    "url": "https://github.com/miso-belica/sumy",
-    "description": "Module for automatic summarization of text documents and HTML pages.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "smart_open",
-    "owner": "piskvorky",
-    "url": "https://github.com/piskvorky/smart_open",
-    "description": "Utils for streaming large files (S3, HDFS, gzip, bz2...)",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "skidl",
-    "owner": "devbisme",
-    "url": "https://github.com/devbisme/skidl",
-    "description": "SKiDL is a library that lets you design electronic circuits using Python.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "asammdf",
-    "owner": "danielhrisca",
-    "url": "https://github.com/danielhrisca/asammdf",
-    "description": "Fast Python reader and editor for ASAM MDF / MF4 (Measurement Data Format) files",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "GSEApy",
-    "owner": "zqfang",
-    "url": "https://github.com/zqfang/GSEApy",
-    "description": "Gene Set Enrichment Analysis in Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "streamlit-folium",
-    "owner": "randyzwitch",
-    "url": "https://github.com/randyzwitch/streamlit-folium",
-    "description": "Streamlit Component for rendering Folium maps",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "py-pde",
-    "owner": "zwicker-group",
-    "url": "https://github.com/zwicker-group/py-pde",
-    "description": "Python package for solving partial differential equations using finite differences.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "insight",
-    "owner": "easystats",
-    "url": "https://github.com/easystats/insight",
-    "description": ":crystal_ball: Easy access to model information for various model objects",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "preliz",
-    "owner": "arviz-devs",
-    "url": "https://github.com/arviz-devs/preliz",
-    "description": "Exploring and eliciting probability distributions",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "DashcamCleaner",
-    "owner": "tfaehse",
-    "url": "https://github.com/tfaehse/DashcamCleaner",
-    "description": "Censor identifiable information in videos, in particular dashcam recordings in Germany.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "pwr",
-    "owner": "heliosdrm",
-    "url": "https://github.com/heliosdrm/pwr",
-    "description": "Basic functions for power analysis in R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "av",
-    "owner": "ropensci",
-    "url": "https://github.com/ropensci/av",
-    "description": "Working with Video in R",
-    "language": "C",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "moocore",
-    "owner": "multi-objective",
-    "url": "https://github.com/multi-objective/moocore",
-    "description": "Core Algorithms for Multi-Objective Optimization",
-    "language": "C",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "plm",
-    "owner": "ycroissant",
-    "url": "https://github.com/ycroissant/plm",
-    "description": "Panel Data Econometrics with R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "INLAvaan",
-    "owner": "haziqj",
-    "url": "https://github.com/haziqj/INLAvaan",
-    "description": "An R package for Bayesian structural equation modeling using INLA",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "rddensity",
-    "owner": "rdpackages",
-    "url": "https://github.com/rdpackages/rddensity",
-    "description": "Manipulation Testing Using Local Polynomial Density Methods",
-    "language": "Stata",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "rdmulti",
-    "owner": "rdpackages",
-    "url": "https://github.com/rdpackages/rdmulti",
-    "description": "Robust Local Polynomial Methods for RD designs with Multiple Cutoffs or Multiple Scores",
-    "language": "Stata",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "nprobust",
-    "owner": "nppackages",
-    "url": "https://github.com/nppackages/nprobust",
-    "description": "Kernel Density and Local Polynomial Regression Methods",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "Rmoji",
-    "owner": "3p1d3m",
-    "url": "https://github.com/3p1d3m/Rmoji",
-    "description": "An R package for inserting Emojis in an active R document",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "PedX-Crawler",
-    "owner": "luigi-dintrono",
-    "url": "https://github.com/luigi-dintrono/PedX-Crawler",
-    "description": "YouTube street-crossing video discovery tool by city for PedX pipeline",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "PedX-Insight",
-    "owner": "KimmichGUO",
-    "url": "https://github.com/KimmichGUO/PedX-Insight",
-    "description": "",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "compositional.mle",
-    "owner": "queelius",
-    "url": "https://github.com/queelius/compositional.mle",
-    "description": "Composable MLE solvers: a DSL for maximum likelihood estimation where solvers are first-class functions that combine via chaining, racing, and restarts",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 3
-  },
-  {
-    "name": "academic-research-skills",
-    "owner": "Imbad0202",
-    "url": "https://github.com/Imbad0202/academic-research-skills",
-    "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "black",
-    "owner": "psf",
-    "url": "https://github.com/psf/black",
-    "description": "The uncompromising Python code formatter",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "zotero-better-bibtex",
-    "owner": "retorquere",
-    "url": "https://github.com/retorquere/zotero-better-bibtex",
-    "description": "Make Zotero effective for us LaTeX holdouts",
-    "language": "TypeScript",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "django-oscar",
-    "owner": "django-oscar",
-    "url": "https://github.com/django-oscar/django-oscar",
-    "description": "Domain-driven e-commerce for Django",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "x-transformers",
-    "owner": "lucidrains",
-    "url": "https://github.com/lucidrains/x-transformers",
-    "description": "A concise but complete full-attention transformer with a set of promising experimental features from various papers",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "segment-geospatial",
-    "owner": "opengeos",
-    "url": "https://github.com/opengeos/segment-geospatial",
-    "description": "A Python package for segmenting geospatial data with the Segment Anything Model (SAM)",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "dnspython",
-    "owner": "rthalley",
-    "url": "https://github.com/rthalley/dnspython",
-    "description": "a powerful DNS toolkit for python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "uniface",
-    "owner": "yakhyo",
-    "url": "https://github.com/yakhyo/uniface",
-    "description": "A Unified Face Analysis Library for Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "holidays",
-    "owner": "vacanza",
-    "url": "https://github.com/vacanza/holidays",
-    "description": "Open World Holidays Framework",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "Metaworld",
-    "owner": "Farama-Foundation",
-    "url": "https://github.com/Farama-Foundation/Metaworld",
-    "description": "Collections of robotics environments geared towards benchmarking multi-task and meta reinforcement learning",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "pyts",
-    "owner": "johannfaouzi",
-    "url": "https://github.com/johannfaouzi/pyts",
-    "description": "A Python package for time series classification",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "mujoco_warp",
-    "owner": "google-deepmind",
-    "url": "https://github.com/google-deepmind/mujoco_warp",
-    "description": "GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "mink",
-    "owner": "kevinzakka",
-    "url": "https://github.com/kevinzakka/mink",
-    "description": "Python inverse kinematics based on MuJoCo.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "pycma",
-    "owner": "CMA-ES",
-    "url": "https://github.com/CMA-ES/pycma",
-    "description": "Python implementation of CMA-ES",
-    "language": "Jupyter Notebook",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "metadrive",
-    "owner": "metadriverse",
-    "url": "https://github.com/metadriverse/metadrive",
-    "description": "MetaDrive: Lightweight driving simulator for everyone",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "traffic-simulation-de",
-    "owner": "movsim",
-    "url": "https://github.com/movsim/traffic-simulation-de",
-    "description": "Source code for javascript simulation of website",
-    "language": "JavaScript",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "bayestestR",
-    "owner": "easystats",
-    "url": "https://github.com/easystats/bayestestR",
-    "description": ":ghost: Utilities for analyzing Bayesian models and posterior distributions",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "percentify",
-    "owner": "Daniel15568",
-    "url": "https://github.com/Daniel15568/percentify",
-    "description": "",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "pyranges0",
-    "owner": "pyranges",
-    "url": "https://github.com/pyranges/pyranges0",
-    "description": "Performant Pythonic GenomicRanges",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "bofire",
-    "owner": "experimental-design",
-    "url": "https://github.com/experimental-design/bofire",
-    "description": "Experimental design and (multi-objective) bayesian optimization.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "jsonlite",
-    "owner": "jeroen",
-    "url": "https://github.com/jeroen/jsonlite",
-    "description": "Simple JSON Parser and Generator for R",
-    "language": "C",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "effectsize",
-    "owner": "easystats",
-    "url": "https://github.com/easystats/effectsize",
-    "description": ":dragon: Compute and work with indices of effect size and standardized parameters",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "mendeleev",
-    "owner": "lmmentel",
-    "url": "https://github.com/lmmentel/mendeleev",
-    "description": "A python package for accessing various properties of elements, ions and isotopes in the periodic table of elements.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "myo_sim",
-    "owner": "MyoHub",
-    "url": "https://github.com/MyoHub/myo_sim",
-    "description": "Musculoskeletal Models in MuJoCo",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "sfdep",
-    "owner": "JosiahParry",
-    "url": "https://github.com/JosiahParry/sfdep",
-    "description": "A tidy interface for spatial dependence",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "scikit-spatial",
-    "owner": "ajhynes7",
-    "url": "https://github.com/ajhynes7/scikit-spatial",
-    "description": "Spatial objects and computations based on NumPy arrays.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "scipy-stubs",
-    "owner": "scipy",
-    "url": "https://github.com/scipy/scipy-stubs",
-    "description": "Official type stubs for SciPy",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "ggordiplots",
-    "owner": "jfq3",
-    "url": "https://github.com/jfq3/ggordiplots",
-    "description": "Make ggplot Versions of Vegan's Ordiplots",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "marginplyr",
-    "owner": "sayuks",
-    "url": "https://github.com/sayuks/marginplyr",
-    "description": "SQL-style grouping sets, rollups, and cubes for dplyr and dbplyr",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "honeybee-radiance-postprocess",
-    "owner": "ladybug-tools",
-    "url": "https://github.com/ladybug-tools/honeybee-radiance-postprocess",
-    "description": "🐝 ⚡️ :bar_chart: postprocessing of Radiance results and matrices",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "PedX-Visualizer",
-    "owner": "luigi-dintrono",
-    "url": "https://github.com/luigi-dintrono/PedX-Visualizer",
-    "description": "presents the analysed data on an interactive 3D map, enabling exploration by city, time, and crossing attributes.",
-    "language": "TypeScript",
-    "role": "contributing",
-    "merged_prs": 2
-  },
-  {
-    "name": "archify",
-    "owner": "tt-a1i",
-    "url": "https://github.com/tt-a1i/archify",
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "language": "JavaScript",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "ultralytics",
-    "owner": "ultralytics",
-    "url": "https://github.com/ultralytics/ultralytics",
-    "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "bokeh",
-    "owner": "bokeh",
-    "url": "https://github.com/bokeh/bokeh",
-    "description": "Interactive Data Visualization in the browser, from  Python",
-    "language": "TypeScript",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "colmap",
-    "owner": "colmap",
-    "url": "https://github.com/colmap/colmap",
-    "description": "COLMAP - Structure-from-Motion and Multi-View Stereo",
-    "language": "C++",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "rq",
-    "owner": "rq",
-    "url": "https://github.com/rq/rq",
-    "description": "Simple job queues for Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "so-vits-svc-fork",
-    "owner": "voicepaw",
-    "url": "https://github.com/voicepaw/so-vits-svc-fork",
-    "description": "so-vits-svc fork with realtime support, improved interface and more features.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "mopidy",
-    "owner": "mopidy",
-    "url": "https://github.com/mopidy/mopidy",
-    "description": "Extensible music server written in Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "paper-orchestra",
-    "owner": "google-research",
-    "url": "https://github.com/google-research/paper-orchestra",
-    "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pipreqs",
-    "owner": "bndr",
-    "url": "https://github.com/bndr/pipreqs",
-    "description": "pipreqs - Generate pip requirements.txt file based on imports of any project. Looking for maintainers to move this project forward.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pyinfra",
-    "owner": "pyinfra-dev",
-    "url": "https://github.com/pyinfra-dev/pyinfra",
-    "description": "🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "robolectric",
-    "owner": "robolectric",
-    "url": "https://github.com/robolectric/robolectric",
-    "description": "Android Unit Testing Framework",
-    "language": "Java",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "PySceneDetect",
-    "owner": "Breakthrough",
-    "url": "https://github.com/Breakthrough/PySceneDetect",
-    "description": ":movie_camera: Python and OpenCV-based scene cut/transition detection program & library.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "python-qrcode",
-    "owner": "lincolnloop",
-    "url": "https://github.com/lincolnloop/python-qrcode",
-    "description": "Python QR Code image generator",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "AboutLibraries",
-    "owner": "mikepenz",
-    "url": "https://github.com/mikepenz/AboutLibraries",
-    "description": "AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and provides easy to integrate UI components for Android and Compose Multiplatform environments",
-    "language": "Kotlin",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "JioNLP",
-    "owner": "dongrixinyu",
-    "url": "https://github.com/dongrixinyu/JioNLP",
-    "description": "中文 NLP 预处理、解析工具包，准确、高效、易用 A Chinese NLP Preprocessing & Parsing Package www.jionlp.com",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "leafmap",
-    "owner": "opengeos",
-    "url": "https://github.com/opengeos/leafmap",
-    "description": "A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "PettingZoo",
-    "owner": "Farama-Foundation",
-    "url": "https://github.com/Farama-Foundation/PettingZoo",
-    "description": "A standard API for multi-agent reinforcement learning environments, with popular reference environments and related utilities",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "geoai",
-    "owner": "opengeos",
-    "url": "https://github.com/opengeos/geoai",
-    "description": "GeoAI: Artificial Intelligence for Geospatial Data",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pyslam",
-    "owner": "luigifreda",
-    "url": "https://github.com/luigifreda/pyslam",
-    "description": "pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras. It provides a broad set of modern local and global feature extractors, multiple loop-closure strategies, a volumetric reconstruction module, integrated depth-prediction models, and semantic segmentation capabilities for enhanced scene understanding.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "skfolio",
-    "owner": "skfolio",
-    "url": "https://github.com/skfolio/skfolio",
-    "description": "Python library for portfolio optimization and risk models, built on scikit-learn",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "swifter",
-    "owner": "jmcarpenter2",
-    "url": "https://github.com/jmcarpenter2/swifter",
-    "description": "A package which efficiently applies any function to a pandas dataframe or series in the fastest available manner",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pygraphistry",
-    "owner": "graphistry",
-    "url": "https://github.com/graphistry/pygraphistry",
-    "description": "PyGraphistry is a Python library to quickly load, shape, embed, and explore big graphs with the GPU-accelerated Graphistry visual graph analyzer",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "ureq",
-    "owner": "algesten",
-    "url": "https://github.com/algesten/ureq",
-    "description": "A simple, safe HTTP client",
-    "language": "Rust",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "python-can",
-    "owner": "hardbyte",
-    "url": "https://github.com/hardbyte/python-can",
-    "description": "The can package provides controller area network support for Python developers",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "minisom",
-    "owner": "JustGlowing",
-    "url": "https://github.com/JustGlowing/minisom",
-    "description": ":red_circle: MiniSom is a minimalistic implementation of the Self Organizing Maps",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pyjanitor",
-    "owner": "pyjanitor-devs",
-    "url": "https://github.com/pyjanitor-devs/pyjanitor",
-    "description": "Clean APIs for data cleaning. Python implementation of R package Janitor",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pydash",
-    "owner": "dgilland",
-    "url": "https://github.com/dgilland/pydash",
-    "description": "The kitchen sink of Python utility libraries for doing \"stuff\" in a functional way. Based on the Lo-Dash Javascript library.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "bambi",
-    "owner": "bambinos",
-    "url": "https://github.com/bambinos/bambi",
-    "description": "BAyesian Model-Building Interface (Bambi) in Python.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "RocketPy",
-    "owner": "RocketPy-Team",
-    "url": "https://github.com/RocketPy-Team/RocketPy",
-    "description": "Next generation High-Power Rocketry 6-DOF Trajectory Simulation",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "multiplatform-markdown-renderer",
-    "owner": "mikepenz",
-    "url": "https://github.com/mikepenz/multiplatform-markdown-renderer",
-    "description": "Markdown renderer for Kotlin Multiplatform Projects (Android, iOS, Desktop), using Compose.",
-    "language": "Kotlin",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "autoevals",
-    "owner": "braintrustdata",
-    "url": "https://github.com/braintrustdata/autoevals",
-    "description": "AutoEvals is a tool for quickly and easily evaluating AI model outputs using best practices.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pynndescent",
-    "owner": "lmcinnes",
-    "url": "https://github.com/lmcinnes/pynndescent",
-    "description": "A Python nearest neighbor descent for approximate nearest neighbors",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "see",
-    "owner": "easystats",
-    "url": "https://github.com/easystats/see",
-    "description": ":art: Visualisation toolbox for beautiful and publication-ready figures",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pyRiemann",
-    "owner": "pyRiemann",
-    "url": "https://github.com/pyRiemann/pyRiemann",
-    "description": "Machine learning for multivariate data through the Riemannian geometry of positive definite matrices in Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pydata-sphinx-theme",
-    "owner": "pydata",
-    "url": "https://github.com/pydata/pydata-sphinx-theme",
-    "description": "A clean, three-column Sphinx theme with Bootstrap for the PyData community",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pymdp",
-    "owner": "infer-actively",
-    "url": "https://github.com/infer-actively/pymdp",
-    "description": "A Python implementation of active inference for Markov Decision Processes",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "dtplyr",
-    "owner": "tidyverse",
-    "url": "https://github.com/tidyverse/dtplyr",
-    "description": "Data table backend for dplyr",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "taOS",
-    "owner": "jaylfc",
-    "url": "https://github.com/jaylfc/taOS",
-    "description": "Self-hosted AI agent OS. Your memory, chat, agents, and files stay on hardware you own, offline by default, cloud by choice. Offline AI memory (taOSmd), self-hosted multi-framework group chat, a full web desktop + app store, and auto-clustering across the consumer hardware you already have (Orange/Raspberry Pi, Mac mini, gaming PC).",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "DataExplorer",
-    "owner": "boxuancui",
-    "url": "https://github.com/boxuancui/DataExplorer",
-    "description": "Agentic and Automated Exploratory Data Analysis",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "parameters",
-    "owner": "easystats",
-    "url": "https://github.com/easystats/parameters",
-    "description": ":bar_chart: Computation and processing of models' parameters",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "visdat",
-    "owner": "ropensci",
-    "url": "https://github.com/ropensci/visdat",
-    "description": "Preliminary Exploratory Visualisation of Data",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "fivethirtyeight",
-    "owner": "rudeboybert",
-    "url": "https://github.com/rudeboybert/fivethirtyeight",
-    "description": "R package of data and code behind the stories and interactives at FiveThirtyEight",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "seisbench",
-    "owner": "seisbench",
-    "url": "https://github.com/seisbench/seisbench",
-    "description": "SeisBench - A toolbox for machine learning in seismology",
-    "language": "Jupyter Notebook",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "RxInfer.jl",
-    "owner": "ReactiveBayes",
-    "url": "https://github.com/ReactiveBayes/RxInfer.jl",
-    "description": "Julia package for automated Bayesian inference on a factor graph with reactive message passing",
-    "language": "Jupyter Notebook",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "scenariogeneration",
-    "owner": "pyoscx",
-    "url": "https://github.com/pyoscx/scenariogeneration",
-    "description": "Python library to generate linked OpenDRIVE and OpenSCENARIO files",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "glmmTMB",
-    "owner": "glmmTMB",
-    "url": "https://github.com/glmmTMB/glmmTMB",
-    "description": "glmmTMB",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "dygraphs",
-    "owner": "rstudio",
-    "url": "https://github.com/rstudio/dygraphs",
-    "description": "R interface to dygraphs",
-    "language": "JavaScript",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "googleVis",
-    "owner": "mages",
-    "url": "https://github.com/mages/googleVis",
-    "description": "Interface between R and the Google Chart Tools",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "config",
-    "owner": "rstudio",
-    "url": "https://github.com/rstudio/config",
-    "description": "config package for R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "ggseqlogo",
-    "owner": "omarwagih",
-    "url": "https://github.com/omarwagih/ggseqlogo",
-    "description": "Publication-quality sequence logos in R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "epoxy",
-    "owner": "gadenbuie",
-    "url": "https://github.com/gadenbuie/epoxy",
-    "description": "Extra-strength glue engines for R Markdown, Quarto, and Shiny",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pymzML",
-    "owner": "pymzml",
-    "url": "https://github.com/pymzml/pymzML",
-    "description": "pymzML - an interface between Python and mzML Mass spectrometry Files",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "surveydown",
-    "owner": "surveydown-dev",
-    "url": "https://github.com/surveydown-dev/surveydown",
-    "description": "Markdown-Based, Programmable Surveys Using R, Quarto, Shiny, and PostgreSQL",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "IATK",
-    "owner": "MaximeCordeil",
-    "url": "https://github.com/MaximeCordeil/IATK",
-    "description": "Immersive Analytics Toolkit",
-    "language": "C#",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "dendextend",
-    "owner": "talgalili",
-    "url": "https://github.com/talgalili/dendextend",
-    "description": "Extending R's Dendrogram Functionality",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "jsonref",
-    "owner": "gazpachoking",
-    "url": "https://github.com/gazpachoking/jsonref",
-    "description": "Automatically dereferences JSON references within a JSON document.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "daqp",
-    "owner": "darnstrom",
-    "url": "https://github.com/darnstrom/daqp",
-    "description": "A dual active-set algorithm for convex quadratic programming",
-    "language": "C",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "ghclass",
-    "owner": "rundel",
-    "url": "https://github.com/rundel/ghclass",
-    "description": "Tools for managing classroom organizations",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "SHAPforxgboost",
-    "owner": "liuyanguu",
-    "url": "https://github.com/liuyanguu/SHAPforxgboost",
-    "description": "SHAP (SHapley Additive exPlnation) visualization for 'XGBoost' in 'R'",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "lambdr",
-    "owner": "mdneuzerling",
-    "url": "https://github.com/mdneuzerling/lambdr",
-    "description": "Run R containers on AWS Lambda",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "lola",
-    "owner": "LobsterTrap",
-    "url": "https://github.com/LobsterTrap/lola",
-    "description": "Lola is able to package AI Context Modules or skills into a distributed package to be supported across multiple AI assistants. Think of your skill as the RPM package and Lola as the YUM/DNF. Write your skills once, run everywhere.",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "aplot",
-    "owner": "YuLab-SMU",
-    "url": "https://github.com/YuLab-SMU/aplot",
-    "description": "Decorate a plot with associated information",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "texreg",
-    "owner": "leifeld-lab",
-    "url": "https://github.com/leifeld-lab/texreg",
-    "description": "Conversion of R Regression Output to LaTeX or HTML Tables",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "RcppEigen",
-    "owner": "RcppCore",
-    "url": "https://github.com/RcppCore/RcppEigen",
-    "description": "Rcpp integration for the Eigen templated linear algebra library",
-    "language": "C++",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pye57",
-    "owner": "davidcaron",
-    "url": "https://github.com/davidcaron/pye57",
-    "description": "Read and write e57 point clouds from Python",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "diffneusim",
-    "owner": "neumovelab",
-    "url": "https://github.com/neumovelab/diffneusim",
-    "description": "",
-    "language": "Cuda",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "flowchart",
-    "owner": "bruigtp",
-    "url": "https://github.com/bruigtp/flowchart",
-    "description": "flowchart is an R package for drawing participant flow diagrams directly from a dataframe using tidyverse.",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "dirichletprocess",
-    "owner": "dm13450",
-    "url": "https://github.com/dm13450/dirichletprocess",
-    "description": "Build dirichletprocess objects for data analysis",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "ryandexdirect",
-    "owner": "selesnow",
-    "url": "https://github.com/selesnow/ryandexdirect",
-    "description": "R клиент для работы с API Яндекса, загрузка данных из Яндекс.Директ в R.",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "GraphPPL.jl",
-    "owner": "ReactiveBayes",
-    "url": "https://github.com/ReactiveBayes/GraphPPL.jl",
-    "description": "DSL for probabilistic models specification and probabilistic programming.",
-    "language": "Julia",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "lmeresampler",
-    "owner": "aloy",
-    "url": "https://github.com/aloy/lmeresampler",
-    "description": "R package for resampling multilevel models",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "actipy",
-    "owner": "OxWearables",
-    "url": "https://github.com/OxWearables/actipy",
-    "description": "Python Software Development Kit (SDK) to process wearable sensor data",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "wordbankr",
-    "owner": "langcog",
-    "url": "https://github.com/langcog/wordbankr",
-    "description": "R package for accessing Wordbank",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "mcboost",
-    "owner": "mlr-org",
-    "url": "https://github.com/mlr-org/mcboost",
-    "description": "Multi-Calibration & Multi-Accuracy Boosting for R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "shinyscholar",
-    "owner": "simon-smart88",
-    "url": "https://github.com/simon-smart88/shinyscholar",
-    "description": "A template for creating modular shiny applications that meet academic standards and are reproducible",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "sbtools",
-    "owner": "DOI-USGS",
-    "url": "https://github.com/DOI-USGS/sbtools",
-    "description": "Tools for interfacing R with ScienceBase data services.",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "indicspecies",
-    "owner": "emf-creaf",
-    "url": "https://github.com/emf-creaf/indicspecies",
-    "description": "Studying the statistical relationship between species and groups of sites",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "vibass",
-    "owner": "VABAR",
-    "url": "https://github.com/VABAR/vibass",
-    "description": "R-package for the introductory course on Bayesian inference at the València International Bayesian Summer School",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "pgirmess",
-    "owner": "pgiraudoux",
-    "url": "https://github.com/pgiraudoux/pgirmess",
-    "description": "R package: set of tools for reading, writing and transforming spatial and seasonal data in ecology, model selection and specific statistical tests",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "timeperiodsR",
-    "owner": "selesnow",
-    "url": "https://github.com/selesnow/timeperiodsR",
-    "description": "Пакет для упрощенного определения временных интервалов в R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "modeltests",
-    "owner": "alexpghayes",
-    "url": "https://github.com/alexpghayes/modeltests",
-    "description": "test infrastructure for modeling related tasks",
-    "language": "HTML",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "longpower",
-    "owner": "mcdonohue",
-    "url": "https://github.com/mcdonohue/longpower",
-    "description": "longpower: Sample Size Calculations for Longitudinal Data",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "dropboxdrivefs",
-    "owner": "fsspec",
-    "url": "https://github.com/fsspec/dropboxdrivefs",
-    "description": "dropbox implementation for intake module",
-    "language": "Python",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "phia",
-    "owner": "heliosdrm",
-    "url": "https://github.com/heliosdrm/phia",
-    "description": "Post-hoc Interaction Analysis in R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "tdaunif",
-    "owner": "tdaverse",
-    "url": "https://github.com/tdaverse/tdaunif",
-    "description": "uniform samplers from immersed manifolds",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "crstools",
-    "owner": "EvolEcolGroup",
-    "url": "https://github.com/EvolEcolGroup/crstools",
-    "description": "Tools to work on map projections in R",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "musicMCT",
-    "owner": "satbq",
-    "url": "https://github.com/satbq/musicMCT",
-    "description": "R package musicMCT",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "orthoMTL",
-    "owner": "Novartis",
-    "url": "https://github.com/Novartis/orthoMTL",
-    "description": "Multi-task learning with orthogonality / disjoint-support constraints (R package)",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "multcompview",
-    "owner": "lselzer",
-    "url": "https://github.com/lselzer/multcompview",
-    "description": "",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "nabla",
-    "owner": "queelius",
-    "url": "https://github.com/queelius/nabla",
-    "description": "Arbitrary-order exact derivatives at machine precision",
-    "language": "R",
-    "role": "contributing",
-    "merged_prs": 1
-  },
-  {
-    "name": "locci",
-    "owner": "computationalinteraction",
-    "url": "https://github.com/computationalinteraction/locci",
-    "description": "Living and Open Curriculum on Computational Interaction",
-    "language": "",
-    "role": "contributing",
     "merged_prs": 0
   }
 ]
